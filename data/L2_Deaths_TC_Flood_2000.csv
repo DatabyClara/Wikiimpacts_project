@@ -1,0 +1,1299 @@
+Event_ID,Administrative_Areas_Norm,Administrative_Areas_GID,Administrative_Areas_Type,Administrative_Areas_GeoJson,Start_Date_Day,Start_Date_Month,Start_Date_Year,End_Date_Day,End_Date_Month,End_Date_Year,Num_Min,Num_Max,Num_Approx
+B816eAH,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],25.0,8.0,2020.0,25.0,8.0,2020.0,1.0,1.0,0
+b84nL9W,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2018.0,,,2018.0,86.0,86.0,0
+BAAPqce,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2023.0,,,2023.0,0.0,0.0,0
+BAAPqce,['United States'],[['USA']],['administrative:country'],['united-states'],,,2023.0,,,2023.0,0.0,0.0,0
+bAFuMRA,['Portugal'],[['PRT']],['administrative:country'],['portugal'],,,2018.0,,,2018.0,2.0,2.0,0
+bAFuMRA,['France'],[['FRA']],['administrative:country'],['france'],,,2018.0,,,2018.0,15.0,15.0,0
+P6ySXfH,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2009.0,,,2009.0,60.0,60.0,0
+P70qSNC,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2010.0,,,2010.0,0.0,0.0,0
+P70qSNC,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2010.0,,,2010.0,9.0,9.0,0
+P70qSNC,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2010.0,,,2010.0,10.0,10.0,0
+P84fSeD,['Tonga'],[['TON']],['administrative:country'],['tonga'],,,2014.0,,,2014.0,1.0,1.0,0
+pbvZQmU,['North Macedonia'],[['MKD']],['administrative:country'],['north-macedonia'],6.0,8.0,2016.0,7.0,8.0,2016.0,21.0,22.0,1
+PcZGWIf,['Fiji'],[['FJI']],['administrative:country'],['fiji'],21.0,1.0,2012.0,12.0,2.0,2012.0,52.0,53.0,1
+PDgR1D4,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2009.0,,,2009.0,0.0,0.0,0
+1Qz3ezV,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2015.0,,,2015.0,2.0,2.0,1
+1Qz3ezV,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2015.0,,,2015.0,2.0,2.0,1
+1Qz3ezV,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2015.0,,,2015.0,1.0,1.0,1
+1Qz3ezV,['United States'],[['USA']],['administrative:country'],['united-states'],,,2015.0,,,2015.0,4.0,4.0,0
+1RqwYKC,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2008.0,,,2008.0,17.0,17.0,0
+1RqwYKC,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2008.0,,,2008.0,2.0,2.0,1
+1RqwYKC,['United States'],[['USA']],['administrative:country'],['united-states'],,,2008.0,,,2008.0,3.0,3.0,1
+1wLQqad,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2023.0,,,2023.0,3.0,3.0,0
+1Xq4lKw,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2003.0,,,2003.0,1.0,1.0,0
+1Xq4lKw,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2003.0,,,2003.0,3.0,3.0,0
+1Xq4lKw,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2003.0,,,2003.0,40.0,40.0,0
+1YwOovg,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2013.0,,,2013.0,4.0,4.0,0
+1YwOovg,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2013.0,,,2013.0,35.0,35.0,0
+2PmUmT3,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2021.0,,,2021.0,4.0,4.0,0
+2PmUmT3,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2021.0,,,2021.0,2.0,2.0,1
+2PmUmT3,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2021.0,,,2021.0,1.0,1.0,0
+6ec3Y0Z,['Guadeloupe'],[['GLP']],['administrative:state'],['guadeloupe'],,,2012.0,,,2012.0,1.0,1.0,0
+6eguJa3,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2017.0,,,2017.0,10.0,10.0,0
+6EWUGQW,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2006.0,,,2006.0,1.0,1.0,0
+7gbHNbA,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2019.0,,,2019.0,0.0,0.0,0
+7iUo5rD,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2023.0,,,2023.0,33.0,33.0,0
+7M9ntEn,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2001.0,,,2001.0,5.0,5.0,0
+7M9ntEn,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2001.0,,,2001.0,21.0,21.0,0
+7M9ntEn,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2001.0,,,2001.0,16.0,16.0,0
+7M9ntEn,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2001.0,,,2001.0,5.0,5.0,0
+88sV7lL,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2004.0,,,2004.0,0.0,0.0,0
+8b8LjQz,['Brazil'],[['BRA']],['administrative:country'],['brazil'],,,2021.0,,,2021.0,15.0,15.0,1
+8bvWKCo,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2022.0,,,2022.0,9.0,9.0,0
+rtJyJTL,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2005.0,,,2005.0,0.0,0.0,0
+RTytuu9,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2014.0,,,2014.0,70.0,70.0,0
+RUsi3mW,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2012.0,,,2012.0,1.0,1.0,0
+RUsi3mW,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2012.0,,,2012.0,96.0,96.0,1
+rvEAojg,['United States'],[['USA']],['administrative:country'],['united-states'],,,2020.0,,,2020.0,1.0,1.0,0
+RvuZMxQ,['Tonga'],[['TON']],['administrative:country'],['tonga'],,,2006.0,,,2006.0,0.0,0.0,0
+RwJda1S,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2017.0,,,2017.0,78.0,78.0,0
+RXDml1G,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2005.0,,,2005.0,25.0,25.0,0
+RyShuo5,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2020.0,,,2020.0,31.0,31.0,0
+RyShuo5,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2020.0,,,2020.0,4.0,4.0,0
+SCLNInJ,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2001.0,,,2001.0,8.0,8.0,0
+sEmeZRx,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2005.0,,,2005.0,25.0,25.0,0
+SGP4cLU,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2013.0,,,2013.0,2.0,2.0,0
+SGP4cLU,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2013.0,,,2013.0,44.0,44.0,0
+SH163Zb,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2000.0,,,2000.0,600.0,800.0,1
+SHCVR3n,['United States'],[['USA']],['administrative:country'],['united-states'],,,2013.0,,,2013.0,0.0,0.0,0
+sjOibdJ,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2008.0,,,2008.0,2.0,2.0,0
+sjOibdJ,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2008.0,,,2008.0,19.0,19.0,0
+sjOibdJ,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2008.0,,,2008.0,4.0,4.0,0
+SJoKhRr,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2001.0,,,2001.0,94.0,95.0,1
+Sk0HJLv,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2010.0,,,2010.0,6.0,6.0,0
+Z09NOd6,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2009.0,,,2009.0,0.0,0.0,0
+z1sS45s,"['Federated States of Micronesia', 'Guam, United States', 'Northern Mariana Islands, United States']","[[], [], []]","['administrative:country', 'administrative:state', 'administrative:state']","['federated-states-of-micronesia', 'guam--united-states', 'northern-mariana-islands--united-states']",,,2019.0,,,2019.0,0.0,0.0,0
+z27nHz2,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2004.0,,,2004.0,68.0,68.0,0
+z27nHz2,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2004.0,,,2004.0,30.0,50.0,1
+z5loLrV,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2020.0,,,2020.0,15.0,15.0,0
+Z5n7p0Z,['United States'],[['USA']],['administrative:country'],['united-states'],,,2017.0,,,2017.0,0.0,0.0,0
+Zaulw1o,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2016.0,,,2016.0,2.0,3.0,1
+zjQl6Io,['Saint Lucia'],[['LCA']],['administrative:country'],['saint-lucia'],,,2010.0,,,2010.0,9.0,9.0,1
+zjQl6Io,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2010.0,,,2010.0,20.0,20.0,0
+zjQl6Io,['Curacao'],[[]],['administrative:country'],['curacao'],,,2010.0,,,2010.0,2.0,2.0,0
+ZKR32cy,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2016.0,,,2016.0,14.0,14.0,0
+ZKsO3QI,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2010.0,,,2010.0,85.0,85.0,0
+zlt9x0C,"['Belize', 'Guatemala', 'Honduras', 'Mexico']","[['BLZ'], ['GTM'], ['HND'], ['MEX']]","['administrative:country', 'administrative:country', 'administrative:country', 'administrative:country']","['belize', 'guatemala', 'honduras', 'mexico']",,,2022.0,,,2022.0,0.0,0.0,0
+CXBtIRK,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2009.0,,,2009.0,0.0,0.0,0
+cxeQ3w6,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2013.0,,,2013.0,9.0,9.0,0
+CylcsoW,['United States'],[['USA']],['administrative:country'],['united-states'],,,2023.0,,,2023.0,3.0,3.0,0
+CylcsoW,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2023.0,,,2023.0,1.0,1.0,0
+CYnV9jP,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2020.0,,,2020.0,0.0,0.0,0
+cYo3pke,['United States'],[['USA']],['administrative:country'],['united-states'],,,2006.0,,,2006.0,3.0,3.0,0
+cYo3pke,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2006.0,,,2006.0,4.0,4.0,1
+D5Ae1iU,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2012.0,,,2012.0,24.0,24.0,0
+MKzzu6a,['United States'],[['USA']],['administrative:country'],['united-states'],,,2004.0,,,2004.0,1.0,1.0,0
+MLdoP3w,['Saint Vincent and the Grenadines'],[['VCT']],['administrative:country'],['saint-vincent-and-the-grenadines'],,,2018.0,,,2018.0,2.0,2.0,0
+MmzSkCs,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2016.0,,,2016.0,3.0,3.0,0
+MmzSkCs,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2016.0,,,2016.0,111.0,111.0,0
+mnBF44R,['Bermuda'],[['BMU']],['administrative:country'],['bermuda'],,,2006.0,,,2006.0,2.0,2.0,1
+MY8qCUu,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],15.0,6.0,2014.0,22.0,6.0,2014.0,0.0,0.0,0
+n3Ev5zO,['United States'],[['USA']],['administrative:country'],['united-states'],,,2002.0,,,2002.0,4.0,4.0,1
+N3oqVmE,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2011.0,,,2011.0,6.0,6.0,1
+nQnn5nt,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2001.0,,,2001.0,19.0,19.0,0
+pHOQniA,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],18.0,1.0,2022.0,23.0,1.0,2022.0,34.0,34.0,0
+PjUmHKC,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2016.0,,,2016.0,9.0,9.0,1
+pLr7Ggr,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2024.0,,,2024.0,6.0,6.0,1
+pLr7Ggr,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2024.0,,,2024.0,2.0,2.0,0
+poX4FHP,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2011.0,,,2011.0,3.0,3.0,0
+pS5VLDg,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2015.0,,,2015.0,3.0,3.0,0
+PSJKCIj,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2018.0,,,2018.0,25.0,25.0,1
+PSJKCIj,['United States'],[['USA']],['administrative:country'],['united-states'],,,2018.0,,,2018.0,2.0,2.0,1
+ptdLJOZ,['Réunion'],[['REU']],['administrative:state'],['reunion'],,,2007.0,,,2007.0,2.0,2.0,0
+ptdLJOZ,['Mauritius'],[['MUS']],['administrative:country'],['mauritius'],,,2007.0,,,2007.0,2.0,2.0,0
+PxQ1aIu,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2019.0,,,2019.0,9.0,9.0,0
+PY8vA9N,['Vanuatu'],[['VUT']],['administrative:country'],['vanuatu'],,,2001.0,,,2001.0,1.0,1.0,1
+PY8vA9N,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2001.0,,,2001.0,1.0,1.0,1
+pZAT4e1,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2020.0,,,2020.0,41.0,41.0,0
+pZAT4e1,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2020.0,,,2020.0,2.0,2.0,0
+pZAT4e1,['Russia'],[['RUS']],['administrative:country'],['russia'],,,2020.0,,,2020.0,3.0,3.0,0
+q0ZVCyI,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2021.0,,,2021.0,10.0,10.0,0
+Q19RL1W,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2003.0,,,2003.0,89.0,89.0,0
+43CMVht,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2017.0,,,2017.0,2.0,2.0,0
+47BCpXT,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2004.0,,,2004.0,3006.0,3007.0,1
+47BCpXT,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2004.0,,,2004.0,0.0,0.0,1
+47BCpXT,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2004.0,,,2004.0,5.0,5.0,1
+47BCpXT,['United States'],[['USA']],['administrative:country'],['united-states'],,,2004.0,,,2004.0,5.0,5.0,1
+49qAbLZ,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2012.0,,,2012.0,0.0,0.0,0
+49ZRknB,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2011.0,,,2011.0,0.0,0.0,0
+4aPK1ob,['Bermuda'],[['BMU']],['administrative:country'],['bermuda'],,,2003.0,,,2003.0,4.0,4.0,0
+4aPK1ob,['United States'],[['USA']],['administrative:country'],['united-states'],,,2003.0,,,2003.0,4.0,4.0,0
+4BeQTwe,['Costa Rica'],[['CRI']],['administrative:country'],['costa-rica'],,,2008.0,,,2008.0,2.0,2.0,0
+4BeQTwe,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2008.0,,,2008.0,3.0,3.0,0
+4BeQTwe,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2008.0,,,2008.0,5.0,5.0,0
+4QKB0gS,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2024.0,,,2024.0,6.0,6.0,0
+4teuqtN,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2016.0,,,2016.0,3.0,3.0,0
+4Wg8gYy,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2012.0,,,2012.0,0.0,0.0,0
+4Ymy1Nf,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2008.0,,,2008.0,25.0,25.0,0
+4YqZPHi,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2020.0,,,2020.0,5.0,5.0,0
+52NeqdU,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2012.0,,,2012.0,0.0,0.0,0
+55k6f8r,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2006.0,,,2006.0,4.0,4.0,0
+SxNxYTs,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2011.0,,,2011.0,8.0,8.0,0
+SxNxYTs,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2011.0,,,2011.0,4.0,4.0,0
+SxNxYTs,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2011.0,,,2011.0,10.0,10.0,0
+t2QuflS,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2014.0,,,2014.0,11.0,11.0,0
+T4Vlyeb,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2002.0,,,2002.0,0.0,0.0,0
+T4Vlyeb,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2002.0,,,2002.0,28.0,28.0,0
+t66sGHQ,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2005.0,,,2005.0,12.0,12.0,0
+t66sGHQ,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2005.0,,,2005.0,1.0,1.0,0
+t66sGHQ,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2005.0,,,2005.0,8.0,8.0,0
+t66sGHQ,['Bahamas'],[['BHS']],['administrative:archipelago'],['bahamas'],,,2005.0,,,2005.0,1.0,1.0,0
+t66sGHQ,"['Florida, United States']",[['USA.10_1']],['administrative:state'],['florida--united-states'],,,2005.0,,,2005.0,30.0,30.0,0
+TGvRYCo,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2019.0,,,2019.0,3.0,3.0,0
+TGvRYCo,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2019.0,,,2019.0,5.0,5.0,0
+tGYOsKP,"['Federated States of Micronesia', 'Japan']","[[], ['JPN']]","['administrative:country', 'administrative:country']","['federated-states-of-micronesia', 'japan']",,,2003.0,,,2003.0,0.0,0.0,0
+tHE2Cf5,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2022.0,,,2022.0,121.0,121.0,0
+tHE2Cf5,['Mauritius'],[['MUS']],['administrative:country'],['mauritius'],,,2022.0,,,2022.0,2.0,2.0,0
+thn4yE5,['United States'],[['USA']],['administrative:country'],['united-states'],,,2005.0,,,2005.0,174.0,174.0,1
+thS9Wbk,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2018.0,,,2018.0,0.0,0.0,0
+TK7IYpN,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2020.0,,,2020.0,109.0,109.0,1
+TK7IYpN,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2020.0,,,2020.0,20.0,20.0,1
+TK7IYpN,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],,,2020.0,,,2020.0,4.0,4.0,1
+wwz6cp7,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2013.0,,,2013.0,3.0,3.0,0
+WxbBKMP,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2009.0,,,2009.0,3.0,3.0,0
+WxbBKMP,['United States'],[['USA']],['administrative:country'],['united-states'],,,2009.0,,,2009.0,1.0,1.0,0
+WxocO5s,['United States'],[['USA']],['administrative:country'],['united-states'],,,2019.0,,,2019.0,2.0,2.0,1
+wXTgqnl,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2007.0,,,2007.0,4.0,4.0,0
+wZHyZAv,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2003.0,,,2003.0,13.0,13.0,0
+WzLDmLy,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2009.0,,,2009.0,1.0,1.0,0
+WzLDmLy,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2009.0,,,2009.0,15.0,15.0,0
+WzLDmLy,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2009.0,,,2009.0,2.0,2.0,0
+JmwN3Zh,['Fiji'],[['FJI']],['administrative:country'],['fiji'],20.0,2.0,2016.0,,,,44.0,44.0,0
+JOf3jDw,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2018.0,,,2018.0,8.0,8.0,0
+JpJ1XpX,['United States'],[['USA']],['administrative:country'],['united-states'],,,2000.0,,,2000.0,0.0,0.0,0
+JQBi8Er,['Trinidad and Tobago'],[['TTO']],['administrative:country'],['trinidad-and-tobago'],20.0,6.0,2017.0,21.0,6.0,2017.0,2.0,2.0,0
+jRJGVYy,['United States'],[['USA']],['administrative:country'],['united-states'],,,2005.0,,,2005.0,1.0,1.0,0
+jRJGVYy,['Norway'],[['NOR']],['administrative:country'],['norway'],,,2005.0,,,2005.0,1.0,1.0,0
+JrtAOg4,['United States'],[['USA']],['administrative:country'],['united-states'],,,2019.0,,,2019.0,2.0,2.0,1
+jThDNnW,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2019.0,,,2019.0,1.0,1.0,0
+jtQxCL1,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2017.0,,,2017.0,32.0,32.0,0
+jtQxCL1,['Macau'],[['CHN.MAC']],['administrative:state'],['macau'],,,2017.0,,,2017.0,10.0,10.0,0
+jtQxCL1,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2017.0,,,2017.0,1.0,1.0,0
+JxqRt8n,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2005.0,,,2005.0,147.0,147.0,0
+JxqRt8n,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2005.0,,,2005.0,3.0,3.0,0
+JyMtqVi,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2009.0,,,2009.0,28.0,28.0,0
+jYnCNFe,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2021.0,,,2021.0,3.0,3.0,0
+jyribMR,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2022.0,,,2022.0,2.0,2.0,0
+jyribMR,['United States'],[['USA']],['administrative:country'],['united-states'],,,2022.0,,,2022.0,2.0,2.0,0
+JzcWUIB,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2003.0,,,2003.0,6.0,6.0,1
+k0TjQR5,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2008.0,,,2008.0,6.0,6.0,1
+k0WB4A6,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2013.0,,,2013.0,2.0,2.0,0
+k5L4XwL,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2002.0,,,2002.0,0.0,0.0,0
+k5L4XwL,['Russky Bridge'],[[]],['primary:road'],['russky-bridge'],,,2002.0,,,2002.0,0.0,0.0,0
+BCZZvTX,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2003.0,,,2003.0,1.0,1.0,0
+BD7oULz,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2014.0,,,2014.0,5.0,5.0,1
+BD7oULz,['United States'],[['USA']],['administrative:country'],['united-states'],,,2014.0,,,2014.0,1.0,1.0,1
+BDTzWjj,"['China', 'Vietnam']","[['Z03', 'CHN', 'Z08', 'Z02'], ['VNM']]","['administrative:country', 'administrative:country']","['china', 'vietnam']",,,2007.0,,,2007.0,0.0,0.0,0
+bDVn9fp,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2023.0,,,2023.0,7.0,7.0,0
+bDVn9fp,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2023.0,,,2023.0,143.0,143.0,0
+bDVn9fp,['Malawi'],[['MWI']],['administrative:country'],['malawi'],,,2023.0,,,2023.0,1216.0,1216.0,0
+bDVn9fp,['Zimbabwe'],[['ZWE']],['administrative:country'],['zimbabwe'],,,2023.0,,,2023.0,2.0,2.0,0
+bELGeB7,['Cape Verde'],[['CPV']],['administrative:country'],['cape-verde'],,,2010.0,,,2010.0,0.0,0.0,0
+BeYcoTz,['United States'],[['USA']],['administrative:country'],['united-states'],,,2023.0,,,2023.0,0.0,0.0,0
+Bfov51S,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2006.0,,,2006.0,1.0,1.0,0
+bHcM9Eh,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2022.0,,,2022.0,35.0,36.0,1
+BNruxcv,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2003.0,,,2003.0,9.0,9.0,1
+BO8bsuN,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2010.0,,,2010.0,1.0,1.0,0
+bOacSU7,['Australia'],[['AUS']],['administrative:country'],['australia'],24.0,12.0,2010.0,25.0,12.0,2010.0,1.0,1.0,1
+bOjhxfe,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2012.0,,,2012.0,2.0,2.0,0
+bOjhxfe,['United States'],[['USA']],['administrative:country'],['united-states'],,,2012.0,,,2012.0,3.0,3.0,1
+BovxtKp,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2010.0,,,2010.0,20.0,20.0,1
+BP90vve,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2015.0,,,2015.0,0.0,0.0,0
+BPFZlfn,['United States'],[['USA']],['administrative:country'],['united-states'],,,2003.0,,,2003.0,4.0,4.0,0
+bqlICSY,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],18.0,9.0,2020.0,18.0,9.0,2020.0,2.0,2.0,1
+bqlICSY,['United States'],[['USA']],['administrative:country'],['united-states'],,,2020.0,,,2020.0,1.0,1.0,1
+F7k7oOH,['United States'],[['USA']],['administrative:country'],['united-states'],,,2001.0,,,2001.0,3.0,3.0,0
+fACi9ys,"['United States', 'Canada']","[['USA'], ['CAN']]","['administrative:country', 'administrative:country']","['united-states', 'canada']",,,2014.0,,,2014.0,0.0,0.0,0
+fcVypQ8,['Bahamas'],[['BHS']],['administrative:archipelago'],['bahamas'],,,2019.0,,,2019.0,74.0,74.0,0
+Fcx9nlh,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2007.0,,,2007.0,11.0,11.0,1
+fDSKX5q,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2012.0,,,2012.0,8.0,8.0,0
+fDSKX5q,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2012.0,,,2012.0,2.0,2.0,0
+fmtHEBa,"['Portugal', 'United Kingdom', 'France']","[['PRT'], ['GBR'], ['FRA']]","['administrative:country', 'administrative:country', 'administrative:country']","['portugal', 'united-kingdom', 'france']",,,2019.0,,,2019.0,0.0,0.0,0
+fNhWagL,['New Caledonia'],[['NCL']],['administrative:archipelago'],['new-caledonia'],,,2012.0,,,2013.0,0.0,0.0,1
+Fo6IXKo,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2010.0,,,2010.0,1.0,1.0,0
+Fo6IXKo,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2010.0,,,2010.0,165.0,165.0,0
+Fo6IXKo,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2010.0,,,2010.0,12.0,12.0,0
+Fo6IXKo,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2010.0,,,2010.0,1.0,1.0,0
+fq1penF,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2013.0,,,2014.0,0.0,0.0,0
+Kd0Qe2o,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2019.0,,,2019.0,17.0,17.0,0
+OIiM7RT,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2006.0,,,2006.0,30.0,30.0,0
+OIiM7RT,['Malaysia'],[['MYS']],['administrative:country'],['malaysia'],,,2006.0,,,2006.0,8.0,8.0,0
+Oje9KdU,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2010.0,,,2010.0,1.0,1.0,0
+oKBXA4h,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2013.0,,,2013.0,0.0,0.0,0
+okQVu0Q,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2006.0,,,2006.0,2.0,2.0,0
+oMFvYEm,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2020.0,,,2020.0,6.0,6.0,0
+oX5A3bu,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2017.0,,,2017.0,0.0,0.0,0
+oX5A3bu,['Belize'],[['BLZ']],['administrative:country'],['belize'],,,2017.0,,,2017.0,0.0,0.0,0
+OXPZ2fF,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2000.0,,,2000.0,10.0,10.0,0
+p317Uv0,['United States'],[['USA']],['administrative:country'],['united-states'],,,2019.0,,,2019.0,8.0,8.0,1
+p317Uv0,['United Kingdom'],[['GBR']],['administrative:country'],['united-kingdom'],,,2019.0,,,2019.0,1.0,1.0,1
+P6mupWE,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2013.0,,,2013.0,1.0,1.0,0
+6MFkqzT,['United States'],[['USA']],['administrative:country'],['united-states'],,,2017.0,,,2017.0,1.0,1.0,0
+6Nt8XLU,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2014.0,,,2014.0,2.0,2.0,1
+6Nt8XLU,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2014.0,,,2014.0,2.0,2.0,1
+6Nt8XLU,['Turks and Caicos Islands'],[['TCA']],['administrative:country'],['turks-and-caicos-islands'],,,2014.0,,,2014.0,1.0,1.0,1
+6Nt8XLU,['United States'],[['USA']],['administrative:country'],['united-states'],,,2014.0,,,2014.0,2.0,2.0,1
+6O8teUO,['Kiribati'],[['KIR']],['administrative:country'],['kiribati'],,,2016.0,,,2016.0,4.0,4.0,1
+HjUq1ad,['United States'],[['USA']],['administrative:country'],['united-states'],,,2024.0,,,2024.0,10.0,10.0,1
+HkImQnj,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2015.0,,,2015.0,1.0,1.0,0
+hMw4OO4,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2011.0,,,2011.0,82.0,82.0,0
+ijNYq6u,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2009.0,,,2009.0,28.0,28.0,0
+Im0CZ4m,['United States'],[['USA']],['administrative:country'],['united-states'],,,2010.0,,,2010.0,1.0,1.0,0
+InlBeTa,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2017.0,,,2017.0,13.0,13.0,1
+iNWuEMj,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2011.0,,,2011.0,5.0,5.0,0
+ItF9l10,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2008.0,,,2008.0,4.0,4.0,0
+IWGDzVz,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2003.0,,,2003.0,17.0,17.0,0
+IWGDzVz,['Zimbabwe'],[['ZWE']],['administrative:country'],['zimbabwe'],,,2003.0,,,2003.0,8.0,8.0,0
+IwLEwjy,['Venezuela'],[['VEN']],['administrative:country'],['venezuela'],,,2010.0,,,2010.0,8.0,8.0,0
+IwLEwjy,['Central America'],"[['BLZ', 'CRI', 'SLV', 'GTM', 'HND', 'MEX', 'NIC', 'PAN']]",['UNSD region'],[None],,,2010.0,,,2010.0,69.0,69.0,0
+IwLEwjy,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2010.0,,,2010.0,32.0,32.0,0
+chZmoFg,['Tanzania'],[['TZA']],['administrative:country'],['tanzania'],,,2016.0,,,2016.0,13.0,13.0,0
+CinGncB,"['United States', 'United Kingdom']","[['USA'], ['GBR']]","['administrative:country', 'administrative:country']","['united-states', 'united-kingdom']",,,2014.0,,,2014.0,1.0,1.0,1
+CinGncB,['United Kingdom'],[['GBR']],['administrative:country'],['united-kingdom'],,,2014.0,,,2014.0,1.0,1.0,1
+D5Ae1iU,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2012.0,,,2012.0,5.0,5.0,0
+D5Ae1iU,['Venezuela'],[['VEN']],['administrative:country'],['venezuela'],,,2012.0,,,2012.0,2.0,2.0,0
+D5BEm2V,['Myanmar'],[['MMR']],['administrative:country'],['myanmar'],,,2008.0,,,2008.0,90000.0,90000.0,1
+D5LBZLE,['New Caledonia'],[['NCL']],['administrative:archipelago'],['new-caledonia'],,,2022.0,,,2022.0,1.0,1.0,0
+d8gwyi8,['Vanuatu'],[['VUT']],['administrative:country'],['vanuatu'],9.0,3.0,2014.0,,,,10.0,10.0,0
+dA5hZ4Z,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2013.0,,,2013.0,14.0,14.0,0
+dA5hZ4Z,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2013.0,,,2013.0,13.0,13.0,0
+dci14yN,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2003.0,,,2003.0,5.0,5.0,0
+deRMidb,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2004.0,,,2004.0,168.0,168.0,0
+deRMidb,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2004.0,,,2004.0,1.0,1.0,0
+dfsJYki,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2011.0,,,2011.0,5.0,5.0,1
+dfsJYki,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2011.0,,,2011.0,13.0,13.0,0
+DLcs9BK,['United States'],[['USA']],['administrative:country'],['united-states'],,,2015.0,,,2015.0,1.0,1.0,0
+DM8WBes,['Peru'],[['PER']],['administrative:country'],['peru'],,,2023.0,,,2023.0,0.0,0.0,1
+DnXIl0j,['Somalia'],[['SOM']],['administrative:country'],['somalia'],,,2020.0,,,2020.0,9.0,9.0,0
+DoGQymX,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2009.0,,,2009.0,1.0,1.0,0
+DoGQymX,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2009.0,,,2009.0,6.0,6.0,1
+dpb2hy9,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2015.0,,,2015.0,0.0,0.0,0
+DPE3ZzM,"['Australia', 'Indonesia', 'Christmas Island']","[['AUS'], ['IDN'], ['CXR']]","['administrative:country', 'administrative:country', 'administrative:territory']","['australia', 'indonesia', 'christmas-island']",,,2014.0,,,2014.0,0.0,0.0,0
+dpHzxv8,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2016.0,,,2016.0,546.0,546.0,0
+dpHzxv8,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2016.0,,,2016.0,4.0,4.0,0
+dpHzxv8,['United States'],[['USA']],['administrative:country'],['united-states'],,,2016.0,,,2016.0,47.0,47.0,0
+dpHzxv8,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2016.0,,,2016.0,4.0,4.0,0
+dpHzxv8,['Colombia'],[['COL']],['administrative:country'],['colombia'],,,2016.0,,,2016.0,1.0,1.0,0
+nknLOB4,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2017.0,,,2017.0,5.0,5.0,0
+nOBh1GA,"['Philippines', 'Taiwan', 'China']","[['PHL'], ['TWN'], ['Z03', 'CHN', 'Z08', 'Z02']]","['administrative:country', 'CN Province', 'administrative:country']","['philippines', 'taiwan', 'china']",,,2020.0,,,2020.0,0.0,0.0,0
+nQnn5nt,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2001.0,,,2001.0,21.0,21.0,0
+nQnn5nt,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2001.0,,,2001.0,35.0,35.0,0
+TKxfmrX,['United States'],[['USA']],['administrative:country'],['united-states'],,,2015.0,,,2015.0,21.0,21.0,0
+TKxfmrX,['United States'],[['USA']],['administrative:country'],['united-states'],,,2015.0,,,2015.0,1.0,1.0,0
+TKzFViM,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2006.0,,,2006.0,69.0,69.0,1
+TKzFViM,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2006.0,,,2006.0,220.0,220.0,0
+TKzFViM,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2006.0,,,2006.0,23.0,23.0,0
+TKzFViM,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2006.0,,,2006.0,2.0,2.0,0
+TKzFViM,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2006.0,,,2006.0,1.0,1.0,0
+tmbvjkr,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2005.0,,,2005.0,16.0,16.0,0
+tMKrcFd,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2003.0,,,2003.0,0.0,0.0,0
+tmyiyt4,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2005.0,,,2005.0,1500.0,1600.0,1
+tmyiyt4,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2005.0,,,2005.0,98.0,98.0,0
+tmyiyt4,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2005.0,,,2005.0,72.0,72.0,0
+tmyiyt4,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2005.0,,,2005.0,8.0,8.0,0
+tmyiyt4,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2005.0,,,2005.0,7.0,7.0,0
+tNF0FT2,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2002.0,,,2002.0,0.0,0.0,1
+tNF0FT2,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2002.0,,,2002.0,1.0,1.0,0
+wbOcCqs,['Australia'],[['AUS']],['administrative:country'],['australia'],4.0,1.0,2008.0,4.0,1.0,2008.0,1.0,1.0,0
+wbroxi7,['Belize'],[['BLZ']],['administrative:country'],['belize'],,,2010.0,,,2010.0,2.0,2.0,0
+wcHElpE,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2008.0,,,2008.0,0.0,0.0,0
+WDMe3SY,['Thailand'],[['THA']],['administrative:country'],['thailand'],,,2001.0,,,2001.0,177.0,178.0,1
+WdMp7Z6,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2007.0,,,2007.0,150.0,150.0,0
+WiKS0jV,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2003.0,,,2003.0,3.0,3.0,1
+WoiiOFH,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2012.0,,,2012.0,4.0,4.0,0
+WoiiOFH,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2012.0,,,2012.0,10.0,10.0,0
+WoiiOFH,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2012.0,,,2012.0,3.0,3.0,1
+WpxmVcg,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2019.0,,,2019.0,6.0,6.0,1
+wPY65pH,"['Guadeloupe', 'Antigua and Barbuda', 'Bermuda', 'United States Virgin Islands', 'Maine, United States', 'Nova Scotia', 'New Brunswick', 'Prince Edward Island']","[['GLP'], ['ATG'], ['BMU'], [], ['USA.20_1'], ['CAN.7_1'], ['CAN.4_1'], ['CAN.10_1']]","['administrative:state', 'administrative:country', 'administrative:country', 'administrative:state', 'administrative:state', 'administrative:state', 'administrative:state', 'administrative:state']","['guadeloupe', 'antigua-and-barbuda', 'bermuda', 'united-states-virgin-islands', 'maine--united-states', 'nova-scotia', 'new-brunswick', 'prince-edward-island']",,,2023.0,,,2023.0,0.0,0.0,0
+wqR04QY,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2006.0,,,2006.0,441.0,588.0,1
+WudN906,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2019.0,,,2019.0,3.0,3.0,0
+wwFOEq7,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2020.0,,,2020.0,1.0,1.0,1
+XG1RCk8,['United States'],[['USA']],['administrative:country'],['united-states'],20.0,4.0,2003.0,20.0,4.0,2003.0,2.0,2.0,0
+XGsoufi,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2007.0,,,2007.0,33.0,67.0,1
+XGsoufi,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2007.0,,,2007.0,26.0,26.0,0
+XhgI0xj,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2003.0,,,2003.0,14.0,14.0,0
+xhjhkcS,['United States'],[['USA']],['administrative:country'],['united-states'],,,2003.0,,,2003.0,0.0,0.0,0
+xJkkAeG,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2007.0,,,2007.0,1.0,1.0,0
+xJkkAeG,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2007.0,,,2007.0,2.0,2.0,0
+xJkkAeG,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2007.0,,,2007.0,37.0,37.0,0
+XjPiYYI,['United States'],[['USA']],['administrative:country'],['united-states'],,,2003.0,,,2003.0,2.0,2.0,0
+XPdbpTK,"['Fiji', 'Tonga', 'American Samoa, United States']","[['FJI'], ['TON'], []]","['administrative:country', 'administrative:country', 'administrative:state']","['fiji', 'tonga', 'american-samoa--united-states']",,,2003.0,,,2003.0,0.0,0.0,0
+xpsLmTZ,['Bermuda'],[['BMU']],['administrative:country'],['bermuda'],,,2001.0,,,2001.0,0.0,0.0,0
+xpsLmTZ,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2001.0,,,2001.0,0.0,0.0,0
+xrbZeaJ,['Thailand'],[['THA']],['administrative:country'],['thailand'],10.0,10.0,2010.0,19.0,11.0,2010.0,232.0,232.0,0
+xrbZeaJ,['Malaysia'],[['MYS']],['administrative:country'],['malaysia'],,11.0,2010.0,,11.0,2010.0,4.0,4.0,0
+XvSVWTA,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2020.0,,,2020.0,2.0,2.0,1
+XvyRkqz,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2024.0,,,2024.0,40.0,40.0,0
+XvyRkqz,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2024.0,,,2024.0,10.0,10.0,0
+XvyRkqz,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2024.0,,,2024.0,49.0,49.0,0
+JCONgHz,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2007.0,,,2007.0,3.0,3.0,0
+vrk3YW5,['Germany'],[['DEU']],['administrative:country'],['germany'],,,2014.0,,,2014.0,1.0,1.0,0
+ixP3poJ,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2021.0,,,2021.0,1.0,1.0,1
+ixP3poJ,['United States'],[['USA']],['administrative:country'],['united-states'],,,2021.0,,,2021.0,2.0,2.0,1
+IZtwFxR,['United States'],[['USA']],['administrative:country'],['united-states'],,,2020.0,,,2020.0,14.0,14.0,0
+IZtwFxR,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2020.0,,,2020.0,2.0,2.0,0
+IZtwFxR,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2020.0,,,2020.0,1.0,1.0,0
+J0IFodB,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2000.0,,,2000.0,14.0,14.0,0
+J0IFodB,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2000.0,,,2000.0,57.0,57.0,0
+j2G55QP,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2007.0,,,2007.0,1.0,1.0,0
+j6AP29I,['Australia'],[['AUS']],['administrative:country'],['australia'],19.0,3.0,2010.0,19.0,3.0,2010.0,1.0,1.0,0
+JCONgHz,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2007.0,,,2007.0,10.0,10.0,0
+jE40jtA,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2001.0,,,2001.0,0.0,0.0,0
+jeLEizq,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2014.0,,,2014.0,2.0,2.0,0
+jfgApXD,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2012.0,,,2012.0,5.0,5.0,0
+jfgApXD,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2012.0,,,2012.0,10.0,10.0,0
+JIXwDGY,['Belize'],[['BLZ']],['administrative:country'],['belize'],,,2000.0,,,2000.0,19.0,19.0,0
+JIXwDGY,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2000.0,,,2000.0,30.0,30.0,1
+JIXwDGY,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2000.0,,,2000.0,1.0,1.0,0
+JIXwDGY,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2000.0,,,2000.0,1.0,1.0,0
+JIXwDGY,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2000.0,,,2000.0,6.0,6.0,0
+JIXwDGY,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2000.0,,,2000.0,12.0,12.0,0
+JIywE7c,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2005.0,,,2005.0,2.0,2.0,0
+JIywE7c,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2005.0,,,2005.0,2.0,2.0,0
+JIywE7c,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2005.0,,,2005.0,1.0,1.0,0
+C3xcI4d,['Philippines'],[['PHL']],['administrative:country'],['philippines'],20.0,6.0,2008.0,23.0,6.0,2008.0,1300.0,1400.0,1
+c4dtiWL,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2016.0,,,2016.0,22.0,22.0,0
+c4dtiWL,['Russia'],[['RUS']],['administrative:country'],['russia'],,,2016.0,,,2016.0,3.0,3.0,0
+c4dtiWL,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2016.0,,,2016.0,525.0,526.0,1
+c9PdNmI,['Italy'],[['ITA']],['administrative:country'],['italy'],1.0,10.0,2009.0,2.0,10.0,2009.0,31.0,32.0,1
+Cb8iWl0,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2004.0,,,2004.0,0.0,0.0,0
+CBfb5ut,['United States'],[['USA']],['administrative:country'],['united-states'],,,2016.0,,,2016.0,5.0,5.0,0
+cBi8QJh,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2017.0,,,2017.0,8.0,8.0,0
+cBi8QJh,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2017.0,,,2017.0,8.0,8.0,1
+e2g3DDG,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2013.0,,,2013.0,54.0,54.0,1
+e4JPz9T,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2018.0,,,2018.0,34.0,34.0,1
+E5jO5xp,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2014.0,,,2014.0,2.0,2.0,0
+E5jO5xp,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2014.0,,,2014.0,10.0,10.0,0
+kp4F7cE,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2011.0,,,2011.0,35.0,36.0,1
+KtJmLVG,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2017.0,,,2017.0,83.0,83.0,0
+KtJmLVG,['Brunei'],[['BRN']],['administrative:country'],['brunei'],,,2017.0,,,2017.0,1.0,1.0,0
+kTkEw2R,['United States'],[['USA']],['administrative:country'],['united-states'],,,2005.0,,,2005.0,3.0,3.0,0
+kTkEw2R,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2005.0,,,2005.0,1.0,1.0,0
+kW5CBvT,['Spain'],[['ESP']],['administrative:country'],['spain'],,,2005.0,,,2005.0,0.0,0.0,0
+kx7W0xk,['Indonesia'],[['IDN']],['administrative:country'],['indonesia'],,,2017.0,,,2017.0,41.0,41.0,0
+KXSpCLE,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2018.0,,,2018.0,2.0,2.0,0
+l6XKCIq,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2012.0,,,2012.0,2.0,2.0,0
+lDTRBkv,"['Mexico', 'United States']","[['MEX'], ['USA']]","['administrative:country', 'administrative:country']","['mexico', 'united-states']",,,2011.0,,,2011.0,0.0,0.0,0
+LWr8Tzg,"['United States', 'Canada']","[['USA'], ['CAN']]","['administrative:country', 'administrative:country']","['united-states', 'canada']",,,2019.0,,,2019.0,0.0,0.0,0
+lx1elsp,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2007.0,,,2007.0,87.0,88.0,1
+lx1elsp,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,,,12.0,2017.0,73.0,73.0,0
+lx1elsp,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2007.0,,,2007.0,1.0,1.0,0
+lx1elsp,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2007.0,,,2007.0,1.0,1.0,0
+lx1elsp,['Bahamas'],[['BHS']],['administrative:archipelago'],['bahamas'],,,2007.0,,,2007.0,1.0,1.0,0
+lx1elsp,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2007.0,,,2007.0,1.0,1.0,0
+Lx41c5G,"['Northern Mariana Islands, United States']",[[]],['administrative:state'],['northern-mariana-islands--united-states'],,,2018.0,,,2018.0,2.0,2.0,0
+Lx41c5G,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2018.0,,,2018.0,27.0,27.0,0
+Lx41c5G,['Hong Kong'],[['CHN.HKG']],['administrative:region'],['hong-kong'],,,2018.0,,,2018.0,1.0,1.0,0
+lxwesEd,['United States'],[['USA']],['administrative:country'],['united-states'],,,2023.0,,,2023.0,12.0,12.0,0
+LyijL9Y,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2014.0,,,2014.0,15.0,15.0,1
+lZiAXvJ,['United States'],[['USA']],['administrative:country'],['united-states'],,,2013.0,,,2013.0,4.0,4.0,0
+lzJxRnv,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2005.0,,,2005.0,39.0,39.0,0
+nXJ4J11,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2018.0,,,2018.0,9.0,9.0,0
+NxNFrzx,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2008.0,,,2008.0,5.0,5.0,1
+NxNFrzx,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2008.0,,,2008.0,15.0,15.0,1
+nxxvzAa,['Federated States of Micronesia'],[[]],['administrative:country'],['federated-states-of-micronesia'],,,2015.0,,,2015.0,1.0,1.0,0
+o0gb1WP,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2000.0,,,2000.0,111.0,111.0,0
+o0gb1WP,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2000.0,,,2000.0,3.0,3.0,0
+o1mYmek,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2008.0,,,2008.0,22.0,22.0,1
+Rdx8nf9,['Venezuela'],[['VEN']],['administrative:country'],['venezuela'],,,2024.0,,,2024.0,0.0,0.0,0
+Rdx8nf9,['Saint Vincent and the Grenadines'],[['VCT']],['administrative:country'],['saint-vincent-and-the-grenadines'],,,2024.0,,,2024.0,91.0,101.0,1
+Rdx8nf9,['Grenada'],[['GRD']],['administrative:country'],['grenada'],,,2024.0,,,2024.0,0.0,0.0,0
+Rdx8nf9,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2024.0,,,2024.0,0.0,0.0,0
+Rdx8nf9,['United States'],[['USA']],['administrative:country'],['united-states'],,,2024.0,,,2024.0,36.0,37.0,1
+Rdx8nf9,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2024.0,,,2024.0,0.0,0.0,1
+RjahkMe,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2024.0,,,2024.0,8.0,8.0,1
+UXPiKNI,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2014.0,,,2014.0,18.0,18.0,0
+UXPiKNI,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2014.0,,,2014.0,3.0,3.0,0
+UXPiKNI,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2014.0,,,2014.0,1.0,1.0,0
+uzaITMv,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2010.0,,,2010.0,0.0,0.0,1
+V17X9kN,"['Leeward Islands', 'Bermuda']","[['PYF.4_1'], ['BMU']]","['administrative:archipelago', 'administrative:country']","['leeward-islands', 'bermuda']",,,2023.0,,,2023.0,0.0,0.0,0
+v3tDTtL,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],27.0,7.0,2016.0,29.0,7.0,2016.0,7.0,7.0,1
+v3tDTtL,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],27.0,7.0,2016.0,29.0,7.0,2016.0,7.0,7.0,0
+V4ih2ty,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2014.0,,,2014.0,81.0,81.0,1
+v5eoBEE,['Pakistan'],"[['Z06', 'PAK']]",['administrative:country'],['pakistan'],,,2004.0,,,2004.0,9.0,9.0,0
+V5jkrQ3,['United States'],[['USA']],['administrative:country'],['united-states'],,,2020.0,,,2020.0,1.0,1.0,0
+v5UP6ZU,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],14.0,5.0,2016.0,25.0,5.0,2016.0,101.0,101.0,0
+v5v41RY,['United States'],[['USA']],['administrative:country'],['united-states'],,,2003.0,,,2003.0,0.0,0.0,0
+HpXyE9Q,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2023.0,,,2023.0,2.0,2.0,0
+HpXyE9Q,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2023.0,,,2023.0,2.0,2.0,0
+HpXyE9Q,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2023.0,,,2023.0,2.0,2.0,0
+HpXyE9Q,['Russia'],[['RUS']],['administrative:country'],['russia'],,,2023.0,,,2023.0,3.0,3.0,0
+HQU0YTn,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2012.0,,,2012.0,65.0,66.0,1
+HQU0YTn,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2012.0,,,2012.0,8.0,9.0,1
+HQU0YTn,['South Africa'],[['ZAF']],['administrative:country'],['south-africa'],,,2012.0,,,2012.0,4.0,4.0,0
+htVZsrZ,['United States'],[['USA']],['administrative:country'],['united-states'],5.0,10.0,2005.0,8.0,10.0,2005.0,10.0,10.0,0
+hup5mas,['United States'],[['USA']],['administrative:country'],['united-states'],,,2021.0,,,2021.0,0.0,0.0,0
+i9PR8X9,['Federated States of Micronesia'],[[]],['administrative:country'],['federated-states-of-micronesia'],,,2015.0,,,2015.0,4.0,4.0,0
+i9PR8X9,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2015.0,,,2015.0,5.0,5.0,0
+iAnDPhF,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2017.0,,,2017.0,22.0,22.0,0
+iAnDPhF,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2017.0,,,2017.0,12.0,12.0,0
+iAnDPhF,['Laos'],[['LAO']],['administrative:country'],['laos'],,,2017.0,,,2017.0,1.0,1.0,0
+ICvMEa2,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2002.0,,,2002.0,233.0,234.0,1
+ICvMEa2,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2002.0,,,2002.0,3.0,3.0,0
+DvToPWZ,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2016.0,,,2016.0,37.0,37.0,0
+dx81miP,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2002.0,,,2003.0,76.0,77.0,1
+dx81miP,['Malawi'],[['MWI']],['administrative:country'],['malawi'],,,2002.0,,,2003.0,8.0,8.0,0
+dxSU3g1,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2020.0,,,2021.0,7.0,7.0,0
+DYiwBrh,['United States'],[['USA']],['administrative:country'],['united-states'],,,2024.0,,,2024.0,191.0,191.0,0
+DYiwBrh,"['North Carolina, United States']",[['USA.34_1']],['administrative:state'],['north-carolina--united-states'],,,2024.0,,,2024.0,95.0,95.0,0
+DYiwBrh,"['South Carolina, United States']",[['USA.41_1']],['administrative:state'],['south-carolina--united-states'],,,2024.0,,,2024.0,36.0,36.0,0
+fq8UoGd,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2010.0,,,2010.0,0.0,0.0,1
+Frghl27,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2016.0,,,2016.0,13.0,13.0,0
+Frghl27,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2016.0,,,2016.0,81.0,81.0,0
+fRsbwIy,['Egypt'],[['EGY']],['administrative:country'],['egypt'],11.0,3.0,2020.0,,,,21.0,21.0,0
+fSBsUgp,"['Philippines', 'China', 'Vietnam']","[['PHL'], ['Z03', 'CHN', 'Z08', 'Z02'], ['VNM']]","['administrative:country', 'administrative:country', 'administrative:country']","['philippines', 'china', 'vietnam']",,,2018.0,,,2018.0,0.0,0.0,0
+G2sOZdB,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2009.0,,,2009.0,10.0,10.0,0
+G3eoMDJ,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2004.0,,,2004.0,8.0,8.0,0
+G3eoMDJ,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2004.0,,,2004.0,47.0,47.0,0
+G4ldNRH,"['Federated States of Micronesia', 'Guam, United States', 'Northern Mariana Islands, United States', 'Bonin Islands', 'Alaska, United States']","[[], [], [], [], ['USA.2_1']]","['administrative:country', 'administrative:state', 'administrative:state', 'archipelago:archipelago', 'administrative:state']","['federated-states-of-micronesia', 'guam--united-states', 'northern-mariana-islands--united-states', 'bonin-islands', 'alaska--united-states']",,,2023.0,,,2023.0,0.0,0.0,0
+g8MNm0J,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2000.0,,,2000.0,11.0,11.0,0
+g8MNm0J,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2000.0,,,2000.0,8.0,8.0,0
+g8MNm0J,['Russia'],[['RUS']],['administrative:country'],['russia'],,,2000.0,,,2000.0,9.0,9.0,0
+32QkKzJ,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2015.0,,,2015.0,1.0,1.0,0
+32QkKzJ,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2015.0,,,2015.0,1.0,1.0,0
+35zb7HK,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2011.0,,,2011.0,4.0,4.0,0
+3E8Dmb9,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2005.0,,,2005.0,1.0,1.0,0
+3iD9XnK,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2009.0,,,2009.0,4.0,4.0,0
+3iD9XnK,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2009.0,,,2009.0,5.0,5.0,0
+3iD9XnK,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2009.0,,,2009.0,3.0,3.0,1
+3lI2LJ9,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2019.0,,,2019.0,8.0,8.0,0
+3lI2LJ9,['Pakistan'],"[['Z06', 'PAK']]",['administrative:country'],['pakistan'],,,2019.0,,,2019.0,1.0,1.0,0
+3OSjIjq,['Panama'],[['PAN']],['administrative:country'],['panama'],,,2005.0,,,2005.0,3.0,3.0,0
+3OSjIjq,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2005.0,,,2005.0,6.0,6.0,0
+9t6ivAU,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2019.0,,,2019.0,6.0,6.0,1
+9TjrS4M,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2003.0,,,2003.0,20.0,20.0,0
+9uE3rfD,"['Vanuatu', 'New Zealand']","[['VUT'], ['NZL']]","['administrative:country', 'administrative:country']","['vanuatu', 'new-zealand']",,,2008.0,,,2008.0,0.0,0.0,0
+9Xgf5Vb,['Federated States of Micronesia'],[[]],['administrative:country'],['federated-states-of-micronesia'],,,2002.0,,,2002.0,1.0,1.0,0
+9Xgf5Vb,['Palau'],[['PLW']],['administrative:country'],['palau'],,,2002.0,,,2002.0,1.0,1.0,0
+U2qv7os,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2008.0,,,2008.0,119.0,119.0,1
+U38PzSF,['Comoros'],[['COM']],['administrative:country'],['comoros'],,,2019.0,,,2019.0,0.0,0.0,1
+U38PzSF,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2019.0,,,2019.0,45.0,45.0,0
+U48M0iu,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2020.0,,,2020.0,6.0,7.0,1
+U6BCMSI,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2021.0,,,2021.0,1.0,1.0,0
+u6wMTlJ,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2015.0,,,2015.0,0.0,0.0,0
+VpqHjEy,['Philippines'],[['PHL']],['administrative:country'],['philippines'],12.0,5.0,2008.0,,,,4.0,4.0,1
+vPZmXVm,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2013.0,,,2013.0,18.0,18.0,0
+vPZmXVm,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2013.0,,,2013.0,2.0,2.0,1
+vrk3YW5,['Église Saint-Martin'],[[]],['place_of_worship:amenity'],['eglise-saint-martin'],,,2014.0,,,2014.0,3.0,3.0,0
+vxzPGuk,"['Florida, United States']",[['USA.10_1']],['administrative:state'],['florida--united-states'],18.0,8.0,2008.0,24.0,8.0,2008.0,11.0,11.0,0
+vxzPGuk,['Georgia'],[['USA.11_1']],['administrative:country'],['georgia'],,,2008.0,,,2008.0,1.0,1.0,0
+vxzPGuk,"['Alabama, United States']",[['USA.1_1']],['administrative:state'],['alabama--united-states'],,,2008.0,,,2008.0,1.0,1.0,0
+VYCMecD,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2002.0,,,2002.0,17.0,17.0,0
+VYCMecD,['United States'],[['USA']],['administrative:country'],['united-states'],,,2002.0,,,2002.0,5.0,5.0,0
+VYCMecD,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2002.0,,,2002.0,2.0,2.0,0
+vyZBncv,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2019.0,,,2019.0,24.0,24.0,0
+w3fRqVs,['United States'],[['USA']],['administrative:country'],['united-states'],,,2019.0,,,2019.0,5.0,5.0,1
+W432MZL,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2014.0,,,2014.0,4.0,4.0,1
+yc7pZEq,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2020.0,,,2020.0,31.0,31.0,0
+yc7pZEq,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2020.0,,,2020.0,1.0,1.0,1
+yOoFPY1,['Belize'],[['BLZ']],['administrative:country'],['belize'],,,2001.0,,,2001.0,24.0,24.0,0
+yOoFPY1,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2001.0,,,2001.0,8.0,8.0,0
+yOoFPY1,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2001.0,,,2001.0,2.0,2.0,0
+yoR620A,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2007.0,,,2007.0,6.0,6.0,0
+Yq9irgq,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2012.0,,,2012.0,1.0,1.0,0
+Yq9irgq,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2012.0,,,2012.0,1.0,1.0,0
+Yq9irgq,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2012.0,,,2012.0,4.0,4.0,0
+0rCcd3I,['Saint Lucia'],[['LCA']],['administrative:country'],['saint-lucia'],,,2010.0,,,2010.0,0.0,0.0,0
+0rCcd3I,['Saint Kitts and Nevis'],[['KNA']],['administrative:country'],['saint-kitts-and-nevis'],,,2010.0,,,2010.0,0.0,0.0,0
+0rCcd3I,['United States Virgin Islands'],[[]],['administrative:state'],['united-states-virgin-islands'],,,2010.0,,,2010.0,0.0,0.0,0
+0rCcd3I,['Sint Maarten'],[['SXM']],['administrative:country'],['sint-maarten'],,,2010.0,,,2010.0,0.0,0.0,0
+eTkEXiy,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2022.0,,,2022.0,11.0,11.0,0
+eTkEXiy,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2022.0,,,2022.0,1.0,1.0,0
+eTkEXiy,['Russia'],[['RUS']],['administrative:country'],['russia'],,,2022.0,,,2022.0,8.0,8.0,0
+EUVBiRG,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2003.0,,,2003.0,3.0,3.0,0
+EUVBiRG,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2003.0,,,2003.0,117.0,117.0,0
+EuYpJXK,['United States'],[['USA']],['administrative:country'],['united-states'],,,2002.0,,,2002.0,0.0,0.0,0
+eVX0TcT,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2013.0,,,2013.0,1.0,1.0,0
+eVX0TcT,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2013.0,,,2013.0,4.0,4.0,0
+lFLdDJH,['Tonga'],[['TON']],['administrative:country'],['tonga'],,,2001.0,,,2002.0,1.0,1.0,0
+LiAj9v0,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2020.0,,,2020.0,4.0,4.0,0
+LMjKSRC,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2023.0,,,2023.0,5.0,5.0,0
+0iYowbd,['Zimbabwe'],[['ZWE']],['administrative:country'],['zimbabwe'],,,2017.0,,,2017.0,271.0,271.0,0
+0L4z5s6,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2021.0,,,2021.0,17.0,17.0,1
+0LFkaCx,['United States'],[['USA']],['administrative:country'],['united-states'],14.0,8.0,2017.0,16.0,8.0,2017.0,1.0,1.0,1
+0lfYuN3,['Martinique'],[['MTQ']],['administrative:state'],['martinique'],,,2011.0,,,2011.0,1.0,1.0,0
+0lfYuN3,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2011.0,,,2011.0,3.0,3.0,0
+0lfYuN3,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2011.0,,,2011.0,1.0,1.0,0
+0rCcd3I,"['Leeward Islands', 'British Virgin Islands', 'Puerto Rico', 'Azores', 'Canary Islands']","[['PYF.4_1'], ['VGB'], ['PRI'], ['PRT.2_1'], ['ESP.14_1']]","['administrative:archipelago', 'administrative:country', 'administrative:state', 'administrative:archipelago', 'administrative:state']","['leeward-islands', 'british-virgin-islands', 'puerto-rico', 'azores', 'canary-islands']",,,2010.0,,,2010.0,0.0,0.0,0
+13Em4BS,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2023.0,,,2023.0,1.0,1.0,0
+19yT1NX,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2004.0,,,2004.0,4.0,4.0,0
+19yT1NX,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2004.0,,,2004.0,2.0,2.0,0
+1ahOCYw,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2014.0,,,2014.0,12.0,12.0,1
+1ahOCYw,['United States'],[['USA']],['administrative:country'],['united-states'],,,2014.0,,,2014.0,5.0,5.0,1
+1aqG3S8,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2023.0,,,2023.0,3.0,3.0,0
+1CroGYd,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2021.0,,,2021.0,1.0,1.0,0
+1CroGYd,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2021.0,,,2021.0,5.0,5.0,0
+1Drx5vN,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2008.0,,,2008.0,1.0,1.0,0
+8vaKw75,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2006.0,,,2006.0,0.0,0.0,0
+8xj8maj,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2013.0,,,2013.0,0.0,0.0,0
+8zmte7i,['Nigeria'],[['NGA']],['administrative:country'],['nigeria'],,,2022.0,,,2022.0,611.0,621.0,1
+8zmte7i,['Angola'],[['AGO']],['administrative:country'],['angola'],,,2022.0,,,2022.0,2.0,2.0,0
+8zmte7i,['Benin'],[['BEN']],['administrative:country'],['benin'],,,2022.0,,,2022.0,41.0,41.0,0
+8zmte7i,['Cameroon'],[['CMR']],['administrative:country'],['cameroon'],,,2022.0,,,2022.0,2.0,2.0,0
+8zmte7i,['Central African Republic'],[['CAF']],['administrative:country'],['central-african-republic'],,,2022.0,,,2022.0,11.0,11.0,0
+8zmte7i,['Chad'],[['TCD']],['administrative:country'],['chad'],,,2022.0,,,2022.0,22.0,22.0,0
+8zmte7i,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],['democratic-republic-of-the-congo'],,,2022.0,,,2022.0,169.0,169.0,0
+8zmte7i,['Gabon'],[['GAB']],['administrative:country'],['gabon'],,,2022.0,,,2022.0,7.0,7.0,0
+8zmte7i,"[""Côte d'Ivoire""]",[['CIV']],['administrative:country'],['cote-d-ivoire'],,,2022.0,,,2022.0,15.0,15.0,0
+8zmte7i,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2022.0,,,2022.0,191.0,191.0,0
+8zmte7i,['Malawi'],[['MWI']],['administrative:country'],['malawi'],,,2022.0,,,2022.0,44.0,44.0,0
+R6QF0B1,['United States'],[['USA']],['administrative:country'],['united-states'],,,2016.0,,,2016.0,0.0,0.0,1
+r8ROHix,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2011.0,,,2011.0,9.0,9.0,0
+RaZl7ZO,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2003.0,,,2003.0,8.0,8.0,0
+Rba7Gam,['Rodrigues'],[[]],['administrative:island'],['rodrigues'],,,2013.0,,,2013.0,0.0,0.0,0
+rC7gAec,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],25.0,8.0,2024.0,31.0,8.0,2024.0,49.0,49.0,0
+rC7gAec,['Pakistan'],"[['Z06', 'PAK']]",['administrative:country'],['pakistan'],2.0,9.0,2024.0,3.0,9.0,2024.0,24.0,24.0,0
+Rd000KC,['United States'],[['USA']],['administrative:country'],['united-states'],,,2009.0,,,2009.0,2.0,2.0,1
+rDJSBAo,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2021.0,,,2021.0,4.0,4.0,1
+SmIdRrN,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2018.0,,,2018.0,35.0,35.0,0
+SmIdRrN,['Laos'],[['LAO']],['administrative:country'],['laos'],,,2018.0,,,2018.0,40.0,40.0,0
+snBApmE,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2009.0,,,2009.0,7.0,7.0,0
+U9MesnG,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2015.0,,,2015.0,51.0,51.0,0
+u9MSnCg,['Cook Islands'],[['COK']],['administrative:country'],['cook-islands'],,,2010.0,,,2010.0,0.0,0.0,0
+u9zJ38Y,['Federated States of Micronesia'],[[]],['administrative:country'],['federated-states-of-micronesia'],,,2018.0,,,2018.0,1.0,1.0,1
+u9zJ38Y,['United States'],[['USA']],['administrative:country'],['united-states'],,,2018.0,,,2018.0,1.0,1.0,1
+UaHoUqB,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2011.0,,,2011.0,7.0,7.0,0
+uaZJ2SY,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2010.0,,,2010.0,1.0,1.0,0
+uaZJ2SY,['Central America'],"[['BLZ', 'CRI', 'SLV', 'GTM', 'HND', 'MEX', 'NIC', 'PAN']]",['UNSD region'],[None],,,2010.0,,,2010.0,14.0,14.0,0
+uiX52TT,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2013.0,,,2013.0,15.0,15.0,0
+uiX52TT,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2013.0,,,2013.0,26.0,26.0,0
+uiX52TT,['Laos'],[['LAO']],['administrative:country'],['laos'],,,2013.0,,,2013.0,4.0,4.0,0
+ukRxGjr,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2014.0,,,2014.0,106.0,106.0,0
+ukRxGjr,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2014.0,,,2014.0,88.0,88.0,0
+ukRxGjr,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2014.0,,,2014.0,31.0,31.0,0
+UKuSrsl,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2021.0,,,2021.0,1.0,1.0,0
+uMB2ZyR,['Oman'],[['OMN']],['administrative:country'],['oman'],,,2010.0,,,2010.0,24.0,24.0,0
+uMB2ZyR,['Pakistan'],"[['Z06', 'PAK']]",['administrative:country'],['pakistan'],,,2010.0,,,2010.0,18.0,18.0,1
+uMB2ZyR,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2010.0,,,2010.0,5.0,5.0,0
+uMv9v6y,['Ireland'],[['IRL']],['administrative:country'],['ireland'],,,2017.0,,,2017.0,3.0,3.0,0
+V6RT15Z,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2010.0,,,2010.0,1.0,1.0,1
+V6RT15Z,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2010.0,,,2010.0,0.0,0.0,0
+V7JJJHu,['Grenada'],[['GRD']],['administrative:country'],['grenada'],,,2004.0,,,2004.0,1.0,1.0,0
+vCziWxU,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2022.0,,,2022.0,4.0,4.0,0
+vCziWxU,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2022.0,,,2022.0,1.0,1.0,0
+vF6xAv0,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2008.0,,,2008.0,2.0,2.0,0
+vP4dKk3,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2021.0,,,2021.0,409.0,409.0,0
+vP4dKk3,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2021.0,,,2021.0,1.0,1.0,0
+YrY2KLv,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2007.0,,,2007.0,3.0,3.0,0
+YrY2KLv,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2007.0,,,2007.0,3.0,3.0,0
+gOWVtKy,['United States'],[['USA']],['administrative:country'],['united-states'],,,2018.0,,,2018.0,0.0,0.0,0
+gRGXduI,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2000.0,,,2000.0,0.0,0.0,0
+grSjbBx,"['Lesser Antilles', 'Puerto Rico', 'Dominican Republic']","[[], ['PRI'], ['DOM']]","['archipelago:archipelago', 'administrative:state', 'administrative:country']","['lesser-antilles', 'puerto-rico', 'dominican-republic']",,,2009.0,,,2009.0,0.0,0.0,0
+gv4cRIB,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2009.0,,,2009.0,2.0,2.0,0
+gwWUQrl,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2015.0,,,2015.0,0.0,0.0,0
+gWX69qe,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2021.0,,,2021.0,1.0,1.0,0
+gWX69qe,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2021.0,,,2021.0,11.0,11.0,0
+gWX69qe,['Zimbabwe'],[['ZWE']],['administrative:country'],['zimbabwe'],,,2021.0,,,2021.0,3.0,3.0,0
+gWX69qe,['South Africa'],[['ZAF']],['administrative:country'],['south-africa'],,,2021.0,,,2021.0,10.0,10.0,0
+gWX69qe,['Eswatini'],[[]],['administrative:country'],['eswatini'],,,2021.0,,,2021.0,2.0,2.0,0
+gx7UBVt,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2022.0,,,2022.0,6.0,6.0,0
+gx7UBVt,['United States'],[['USA']],['administrative:country'],['united-states'],,,2022.0,,,2022.0,5.0,5.0,0
+H1xjrZ9,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2005.0,,,2005.0,17.0,17.0,0
+H1xjrZ9,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2005.0,,,2005.0,9.0,9.0,0
+m7Ryk5u,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2012.0,,,2012.0,33.0,33.0,0
+m7Ryk5u,['Réunion'],[['REU']],['administrative:state'],['reunion'],,,2012.0,,,2012.0,1.0,1.0,0
+m7Ryk5u,['Mauritius'],[['MUS']],['administrative:country'],['mauritius'],,,2012.0,,,2012.0,1.0,1.0,0
+maanvnQ,['Mauritius'],[['MUS']],['administrative:country'],['mauritius'],17.0,1.0,2018.0,23.0,1.0,2018.0,2.0,2.0,0
+maanvnQ,['Réunion'],[['REU']],['administrative:state'],['reunion'],18.0,1.0,2018.0,18.0,1.0,2018.0,1.0,1.0,0
+MawiBPs,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2019.0,,,2019.0,5.0,5.0,0
+qAzac38,['United States'],[['USA']],['administrative:country'],['united-states'],,,2011.0,,,2011.0,47.0,47.0,0
+qAzac38,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2011.0,,,2011.0,2.0,2.0,0
+qAzac38,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2011.0,,,2011.0,1.0,1.0,0
+qAzac38,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2011.0,,,2011.0,1.0,1.0,0
+qbQydYK,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2022.0,,,2022.0,12.0,12.0,0
+qbQydYK,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2022.0,,,2022.0,9.0,9.0,0
+qbQydYK,['Cambodia'],[['KHM']],['administrative:country'],['cambodia'],,,2022.0,,,2022.0,16.0,16.0,0
+qbQydYK,['Thailand'],[['THA']],['administrative:country'],['thailand'],,,2022.0,,,2022.0,3.0,3.0,0
+qMHay8O,['Malaysia'],[['MYS']],['administrative:country'],['malaysia'],,,2001.0,,,2002.0,5.0,5.0,0
+qNCIQKa,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2014.0,,,2014.0,1.0,1.0,0
+qowbsF5,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2006.0,,,2006.0,1399.0,1399.0,0
+qowbsF5,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2006.0,,,2006.0,85.0,85.0,0
+qQErycb,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2008.0,,,2008.0,529.0,529.0,0
+qQErycb,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2008.0,,,2008.0,1.0,1.0,0
+qQErycb,['United States'],[['USA']],['administrative:country'],['united-states'],,,2008.0,,,2008.0,7.0,7.0,0
+QqqSa65,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2012.0,,,2012.0,0.0,0.0,0
+qrDBXAe,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2014.0,,,2014.0,1.0,1.0,0
+qrDBXAe,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2014.0,,,2014.0,5.0,5.0,0
+Qrjbr9a,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],28.0,8.0,2018.0,,,,76.0,76.0,0
+QrQK6HR,"['Guam, United States', 'Japan']","[[], ['JPN']]","['administrative:state', 'administrative:country']","['guam--united-states', 'japan']",,,2013.0,,,2013.0,0.0,0.0,0
+5y5FuFa,['Yemen'],[['YEM']],['administrative:country'],['yemen'],,,2018.0,,,2018.0,14.0,14.0,0
+62hUc8y,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2014.0,,,2014.0,2.0,2.0,0
+62hUc8y,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2014.0,,,2014.0,49.0,49.0,1
+62hUc8y,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2014.0,,,2014.0,16.0,16.0,0
+63cERuf,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2014.0,,,2014.0,1.0,1.0,0
+6BTw6am,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2003.0,,,2003.0,41.0,41.0,0
+8ZQ3n8v,['Dominica'],[['DMA']],['administrative:country'],['dominica'],,,2015.0,,,2015.0,30.0,30.0,0
+8ZQ3n8v,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2015.0,,,2015.0,5.0,5.0,0
+9ePAyYE,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2012.0,,,2012.0,11.0,11.0,0
+9ePAyYE,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2012.0,,,2012.0,21.0,21.0,0
+9fwRZ4C,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2016.0,,,2016.0,8.0,8.0,0
+9fwRZ4C,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2016.0,,,2016.0,47.0,47.0,1
+9JEPILW,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2004.0,,,2004.0,18.0,19.0,1
+9jtxqUq,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2011.0,,,2011.0,2.0,2.0,1
+9lnwsmT,['United States'],[['USA']],['administrative:country'],['united-states'],,,2003.0,,,2003.0,51.0,51.0,0
+9mDzhZV,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2007.0,,,2007.0,0.0,0.0,0
+9MIXg5W,"['Fiji', 'Vanuatu', 'New Caledonia', 'Norfolk Island', 'New Zealand']","[['FJI'], ['VUT'], ['NCL'], ['NFK'], ['NZL']]","['administrative:country', 'administrative:country', 'administrative:archipelago', 'administrative:territory', 'administrative:country']","['fiji', 'vanuatu', 'new-caledonia', 'norfolk-island', 'new-zealand']",,,2011.0,,,2011.0,0.0,0.0,0
+9OMqpN1,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2018.0,,,2018.0,0.0,0.0,0
+9rfmYgR,['United States'],[['USA']],['administrative:country'],['united-states'],,,2004.0,,,2004.0,0.0,0.0,0
+AhhLrWJ,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2005.0,,,2005.0,5.0,5.0,0
+AhMt5Ip,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2005.0,,,2005.0,3.0,3.0,0
+al9Msdp,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2015.0,,,2015.0,3.0,3.0,0
+al9Msdp,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2015.0,,,2015.0,1.0,1.0,0
+AnMKuLp,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2020.0,,,2020.0,2.0,2.0,0
+AnMKuLp,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2020.0,,,2020.0,2.0,2.0,0
+AvS0fzp,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2017.0,,,2017.0,14.0,14.0,0
+SOGNx8E,['United States'],[['USA']],['administrative:country'],['united-states'],,,2021.0,,,2021.0,147.0,147.0,1
+SOGNx8E,['Venezuela'],[['VEN']],['administrative:country'],['venezuela'],,,2021.0,,,2021.0,20.0,20.0,0
+0rCcd3I,['Saint Martin'],"[['GGY.8_1', 'JEY.7_1']]",['administrative:state'],['saint-martin'],,,2010.0,,,2010.0,0.0,0.0,0
+9lnwsmT,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2003.0,,,2003.0,1.0,1.0,0
+D5BEm2V,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],27.0,4.0,2008.0,28.0,4.0,2008.0,2.0,2.0,0
+aXBbym8,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2001.0,,,2001.0,0.0,0.0,0
+azS39LM,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2001.0,,,2001.0,8.0,8.0,0
+b2w4H3U,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2007.0,,,2007.0,8.0,8.0,0
+b2w4H3U,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2007.0,,,2007.0,86.0,86.0,0
+b3NjTCt,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2021.0,,,2021.0,0.0,0.0,0
+B4w8wDM,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2013.0,,,2013.0,75.0,75.0,1
+Pf2L5qX,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2021.0,,,2022.0,4.0,4.0,0
+pFgW0LG,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2004.0,,,2004.0,34.0,34.0,0
+pFgW0LG,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2004.0,,,2004.0,43.0,43.0,0
+pFgW0LG,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2004.0,,,2004.0,2.0,2.0,0
+pGmCkWU,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2021.0,,,2021.0,23.0,23.0,0
+pgTU3IS,['Straits Way'],[[]],['service:road'],['straits-way'],,,2021.0,,,2021.0,9.0,9.0,0
+pgTU3IS,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2021.0,,,2021.0,2.0,2.0,0
+pgTU3IS,['Martinique'],[['MTQ']],['administrative:state'],['martinique'],,,2021.0,,,2021.0,1.0,1.0,0
+pgTU3IS,['United States'],[['USA']],['administrative:country'],['united-states'],,,2021.0,,,2021.0,1.0,1.0,0
+1FEZIBs,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2006.0,,,2006.0,4.0,4.0,0
+1fwHJnI,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2018.0,,,2018.0,3.0,3.0,0
+1HFv4as,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2005.0,,,2005.0,14.0,15.0,1
+1J4YphU,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2014.0,,,2014.0,4.0,4.0,0
+1J4YphU,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2014.0,,,2014.0,2.0,2.0,0
+1J4YphU,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2014.0,,,2014.0,3.0,3.0,0
+1kxHlWU,['Mexico'],[['MEX']],['administrative:country'],['mexico'],25.0,6.0,2021.0,26.0,6.0,2021.0,2.0,2.0,0
+1ZD9saW,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2003.0,,,2003.0,2.0,2.0,0
+21V6yrK,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],23.0,6.0,2015.0,24.0,6.0,2015.0,90.0,100.0,1
+23U5h5g,['United States'],[['USA']],['administrative:country'],['united-states'],,,2005.0,,,2005.0,1.0,1.0,0
+2bYkAVe,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2010.0,,,2010.0,54.0,54.0,0
+2bYkAVe,['Thailand'],[['THA']],['administrative:country'],['thailand'],,,2010.0,,,2010.0,78.0,78.0,0
+2bYkAVe,['Malaysia'],[['MYS']],['administrative:country'],['malaysia'],,,2010.0,,,2010.0,4.0,4.0,0
+2DtuttV,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2017.0,,,2017.0,3.0,3.0,0
+2eUj4ft,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2019.0,,,2019.0,6.0,6.0,0
+2eUj4ft,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2019.0,,,2019.0,1.0,1.0,0
+2gUlxuD,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2017.0,,,2017.0,392.0,392.0,1
+77VcTld,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2013.0,,,2013.0,0.0,0.0,1
+783tYJc,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2000.0,,,2000.0,23.0,23.0,0
+783tYJc,['United States'],[['USA']],['administrative:country'],['united-states'],,,2000.0,,,2000.0,3.0,3.0,0
+7aFnQWE,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2015.0,,,2015.0,2.0,2.0,0
+7dDBzvS,['United States'],[['USA']],['administrative:country'],['united-states'],,,2018.0,,,2018.0,39.0,39.0,0
+7dDBzvS,['United States'],[['USA']],['administrative:country'],['united-states'],,,2018.0,,,2018.0,36.0,36.0,1
+7Eca4XW,['Vanuatu'],[['VUT']],['administrative:country'],['vanuatu'],,,2004.0,,,2004.0,2.0,2.0,0
+7Eca4XW,['New Zealand'],[['NZL']],['administrative:country'],['new-zealand'],,,2004.0,,,2004.0,2.0,2.0,0
+7n2khkl,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2022.0,,,2022.0,1.0,1.0,0
+7owO9QN,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2016.0,,,2016.0,7.0,7.0,0
+7p4jtp8,['United States'],[['USA']],['administrative:country'],['united-states'],,,2012.0,,,2012.0,1.0,1.0,0
+7pprjdc,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2013.0,,,2013.0,32.0,32.0,0
+7ptvvzz,['Vanuatu'],[['VUT']],['administrative:country'],['vanuatu'],,,2023.0,,,2023.0,2.0,2.0,1
+7py8eWR,['Rodrigues'],[[]],['administrative:island'],['rodrigues'],,,2003.0,,,2003.0,0.0,0.0,0
+7WC9HcN,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2008.0,,,2008.0,19.0,19.0,0
+7WC9HcN,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2008.0,,,2008.0,11.0,12.0,1
+7wDsD9G,['United States'],[['USA']],['administrative:country'],['united-states'],,,2008.0,,,2008.0,6.0,6.0,0
+84NrlU9,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2004.0,,,2004.0,3.0,3.0,1
+RyShuo5,['United States'],[['USA']],['administrative:country'],['united-states'],,,2020.0,,,2020.0,78.0,78.0,1
+S0xyi0d,['Malawi'],[['MWI']],['administrative:country'],['malawi'],,,2015.0,,,2015.0,176.0,176.0,0
+S0xyi0d,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2015.0,,,2015.0,120.0,120.0,0
+S0xyi0d,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2015.0,,,2015.0,80.0,80.0,0
+S8WmTQ8,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2003.0,,,2003.0,1.0,1.0,0
+SAC7gqq,"['Leeward Islands', 'Bermuda', 'Newfoundland and Labrador', 'Europe']","[['PYF.4_1'], ['BMU'], ['CAN.5_1'], ['ALB', 'AND', 'BIH', 'HRV', 'GIB', 'GRC', 'VAT', 'ITA', 'MLT', 'MNE', 'MKD', 'PRT', 'SMR', 'SRB', 'SVN', 'ESP', 'BLR', 'BGR', 'CZE', 'HUN', 'POL', 'MDA', 'ROU', 'RUS', 'SVK', 'UKR', 'ALA', 'DNK', 'EST', 'FRO', 'FIN', 'GGY', 'ISL', 'IRL', 'IMN', 'JEY', 'LVA', 'LTU', 'NOR', 'SJM', 'SWE', 'GBR', 'AUT', 'BEL', 'FRA', 'DEU', 'LIE', 'LUX', 'MCO', 'NLD', 'CHE']]","['administrative:archipelago', 'administrative:country', 'administrative:state', 'UNSD region']","['leeward-islands', 'bermuda', 'newfoundland-and-labrador', None]",,,2011.0,,,2011.0,0.0,0.0,0
+sb64jZN,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2014.0,,,2014.0,4.0,4.0,0
+sb64jZN,['Comoro Islands'],[[]],['archipelago:archipelago'],['comoro-islands'],,,2014.0,,,2014.0,1.0,1.0,0
+sb64jZN,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2014.0,,,2014.0,3.0,3.0,0
+Sk6xc2b,['Oman'],[['OMN']],['administrative:country'],['oman'],,,2014.0,,,2014.0,4.0,4.0,0
+Zaulw1o,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2016.0,,,2016.0,45.0,45.0,0
+ZaZWcWs,['Western Australia'],[['AUS.11_1']],['administrative:state'],['western-australia'],,,2006.0,,,2006.0,0.0,0.0,0
+zcKExF4,['Papua New Guinea'],[['PNG']],['administrative:country'],['papua-new-guinea'],,,2007.0,,,2007.0,200.0,300.0,1
+ZCLBD7P,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2005.0,,,2005.0,16.0,16.0,0
+ZCLBD7P,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2005.0,,,2005.0,29.0,29.0,0
+ZCLBD7P,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2005.0,,,2005.0,69.0,69.0,0
+ZCLBD7P,['Laos'],[['LAO']],['administrative:country'],['laos'],,,2005.0,,,2005.0,55.0,55.0,0
+ZCLBD7P,['Thailand'],[['THA']],['administrative:country'],['thailand'],,,2005.0,,,2005.0,10.0,10.0,0
+ZfIdxiD,"['United States', 'Mexico']","[['USA'], ['MEX']]","['administrative:country', 'administrative:country']","['united-states', 'mexico']",,,2002.0,,,2002.0,0.0,0.0,0
+Zmuggmb,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2006.0,,,2006.0,11.0,11.0,0
+ZTxQYh0,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2017.0,,,2017.0,1.0,1.0,1
+ZTxQYh0,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],,,2017.0,,,2017.0,203.0,203.0,0
+ZTxQYh0,['Myanmar'],[['MMR']],['administrative:country'],['myanmar'],,,2017.0,,,2017.0,3.0,3.0,1
+zU21nyV,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2022.0,,,2022.0,214.0,214.0,0
+zuhKu1H,"['Northern Mariana Islands, United States']",[[]],['administrative:state'],['northern-mariana-islands--united-states'],,,2004.0,,,2004.0,1.0,1.0,0
+zuhKu1H,"['Guam, United States']",[[]],['administrative:state'],['guam--united-states'],,,2004.0,,,2004.0,1.0,1.0,0
+zuhKu1H,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2004.0,,,2004.0,20.0,20.0,1
+zutmNfK,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2023.0,,,2023.0,1.0,1.0,0
+zUwPYtI,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2011.0,,,2011.0,0.0,0.0,1
+zUwPYtI,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2011.0,,,2011.0,0.0,0.0,1
+zUwPYtI,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2011.0,,,2011.0,24.0,25.0,1
+zUwPYtI,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2011.0,,,2011.0,9.0,10.0,1
+zUYGgME,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2007.0,,,2007.0,3.0,3.0,0
+zUYGgME,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2007.0,,,2007.0,1.0,1.0,0
+zUYGgME,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2007.0,,,2007.0,27.0,27.0,1
+CMtLrgW,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2007.0,,,2007.0,1.0,1.0,0
+CMtLrgW,['United States'],[['USA']],['administrative:country'],['united-states'],,,2007.0,,,2007.0,1.0,1.0,0
+CoEPOuw,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2006.0,,,2006.0,5.0,5.0,0
+cOwapw8,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],19.0,2.0,2026.0,,,,100000.0,100000.0,0
+cOwapw8,['Hong Kong'],[['CHN.HKG']],['administrative:region'],['hong-kong'],,,1894.0,,,,2552.0,2552.0,0
+cOwapw8,['Hong Kong'],[['CHN.HKG']],['administrative:region'],['hong-kong'],19.0,2.0,2026.0,,,,2000.0,2000.0,0
+CPuWhab,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2009.0,,,2009.0,200.0,300.0,1
+CPuWhab,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2009.0,,,2009.0,1.0,1.0,1
+CPuWhab,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2009.0,,,2009.0,3.0,3.0,1
+CRQmw4K,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2021.0,,,2021.0,6.0,6.0,1
+CRQmw4K,['Thailand'],[['THA']],['administrative:country'],['thailand'],,,2021.0,,,2021.0,6.0,6.0,1
+CShAxYX,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2016.0,,,2016.0,13.0,13.0,0
+CTxMipV,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,12.0,1926.0,,12.0,1930.0,2.0,2.0,0
+mnBF44R,['Newfoundland and Labrador'],[['CAN.5_1']],['administrative:state'],['newfoundland-and-labrador'],,,2006.0,,,2006.0,0.0,0.0,0
+MNcILTL,['Philippines'],[['PHL']],['administrative:country'],['philippines'],1.0,10.0,2015.0,3.0,10.0,2015.0,4.0,5.0,1
+MNcILTL,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],3.0,10.0,2015.0,6.0,10.0,2015.0,27.0,27.0,0
+MpRJlbl,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2006.0,,,2006.0,32.0,32.0,0
+mQNNxIL,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2012.0,,,2012.0,112.0,112.0,0
+mQNNxIL,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2012.0,,,2012.0,16.0,26.0,1
+MQNOKDD,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2024.0,,,2024.0,11.0,11.0,0
+MQNOKDD,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2024.0,,,2024.0,1.0,1.0,0
+mvSsCyz,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2020.0,,,2020.0,0.0,0.0,1
+n6i47eM,"['Bermuda', 'Atlantic Canada', 'Newfoundland and Labrador']","[['BMU'], [], ['CAN.5_1']]","['administrative:country', 'region:region', 'administrative:state']","['bermuda', 'atlantic-canada', 'newfoundland-and-labrador']",,,2007.0,,,2007.0,0.0,0.0,0
+N7FjTnw,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2011.0,,,2011.0,34.0,34.0,0
+N7HRQTN,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2012.0,,,2012.0,34.0,34.0,1
+N8dIMFg,"['Mexico', 'United States']","[['MEX'], ['USA']]","['administrative:country', 'administrative:country']","['mexico', 'united-states']",,,2006.0,,,2006.0,0.0,0.0,0
+NCDbrCu,['Philippines'],[['PHL']],['administrative:country'],['philippines'],27.0,10.0,2000.0,,,,40.0,40.0,0
+NCDbrCu,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2000.0,,,2000.0,64.0,64.0,0
+poX4FHP,['Eastern District'],"[['ASM.1_1', 'FJI.2_1', 'GHA6_2', 'SLE.1_1', 'ZMB.3_1']]",['administrative:suburb'],['eastern-district'],,,2011.0,,,2011.0,23.0,23.0,0
+PPDWeP0,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2009.0,,,2009.0,149.0,150.0,1
+PPDWeP0,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2009.0,,,2009.0,190.0,190.0,0
+pRxXC3Z,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2022.0,,,2022.0,15.0,15.0,0
+pS5VLDg,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2015.0,,,2015.0,10.0,10.0,1
+pS5VLDg,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2015.0,,,2015.0,45.0,45.0,0
+q59aaXk,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2007.0,,,2007.0,3.0,3.0,0
+q6odaqX,['United States'],[['USA']],['administrative:country'],['united-states'],12.0,7.0,2008.0,13.0,7.0,2008.0,3.0,3.0,0
+Q7Pm1D2,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2001.0,,,2001.0,168.0,168.0,0
+Q7Pm1D2,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2001.0,,,2001.0,33.0,33.0,0
+Q7Pm1D2,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2001.0,,,2001.0,2.0,2.0,0
+Qa8FbRD,['United States'],[['USA']],['administrative:country'],['united-states'],,,2020.0,,,2020.0,1.0,1.0,1
+Qa8FbRD,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2020.0,,,2020.0,4.0,4.0,0
+3sShjmZ,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2013.0,,,2013.0,4.0,4.0,0
+3sShjmZ,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2013.0,,,2013.0,1.0,1.0,0
+3UEd9Ln,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2018.0,,,2018.0,10.0,10.0,0
+3UEd9Ln,['United States'],[['USA']],['administrative:country'],['united-states'],,,2018.0,,,2018.0,14.0,14.0,1
+3wNWtrW,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2010.0,,,2010.0,31.0,31.0,0
+3wNWtrW,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2010.0,,,2010.0,38.0,38.0,0
+4EtToNQ,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2021.0,,,2021.0,1.0,1.0,1
+4EtToNQ,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2021.0,,,2021.0,2.0,2.0,1
+4KCvDdn,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2008.0,,,2008.0,1.0,1.0,0
+SqsQo9c,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2006.0,,,2006.0,5.0,5.0,0
+SqsQo9c,['United States'],[['USA']],['administrative:country'],['united-states'],,,2006.0,,,2006.0,7.0,7.0,0
+SrxmEnf,['Yemen'],[['YEM']],['administrative:country'],['yemen'],,,2023.0,,,2023.0,2.0,2.0,0
+SsaevPh,['Trinidad'],"[['COL.10.17_2', 'CUB.14.7_1', 'HND.5.22_1', 'PRY.13.28_1', 'PHL.15.45_1']]",['administrative:city'],['trinidad'],,,2001.0,,,2001.0,2.0,2.0,0
+STVlUuc,"['Hawaii, United States', 'Johnston Atoll', 'Japan', 'Russky Bridge']","[['USA.12_1'], [], ['JPN'], []]","['administrative:state', 'region:region', 'administrative:country', 'primary:road']","['hawaii--united-states', 'johnston-atoll', 'japan', 'russky-bridge']",,,2015.0,,,2015.0,0.0,0.0,0
+su5W9G1,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2015.0,,,2015.0,4.0,4.0,0
+SwXHMZU,['Greece'],[['GRC']],['administrative:country'],['greece'],19.0,9.0,2020.0,24.0,9.0,2020.0,4.0,4.0,0
+T7bDiEP,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2009.0,,,2009.0,0.0,0.0,0
+t7BzZMy,['Japan'],[['JPN']],['administrative:country'],['japan'],9.0,10.0,2004.0,10.0,10.0,2004.0,8.0,9.0,1
+T9aXfzH,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],,,2003.0,,,2003.0,260.0,260.0,0
+T9aXfzH,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2003.0,,,2003.0,1300.0,1400.0,1
+t9lCE77,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2012.0,,,2012.0,4.0,5.0,1
+ta04f85,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2002.0,,,2002.0,4.0,4.0,0
+TAYiT5S,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2011.0,,,2011.0,0.0,0.0,0
+TbLBRDs,['Canary Islands'],[['ESP.14_1']],['administrative:state'],['canary-islands'],,,2005.0,,,2005.0,19.0,19.0,0
+TCsJEn5,['United States'],[['USA']],['administrative:country'],['united-states'],,,2016.0,,,2016.0,2.0,2.0,1
+tD5LZdY,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2003.0,,,2003.0,12.0,12.0,0
+tD5LZdY,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2003.0,,,2003.0,2.0,2.0,0
+tf708FE,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2022.0,,,2022.0,0.0,0.0,0
+TGbK7lM,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2006.0,,,2006.0,0.0,0.0,0
+X5crHxs,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2002.0,,,2002.0,85.0,85.0,0
+X5crHxs,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2002.0,,,2002.0,2.0,2.0,0
+X5crHxs,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2002.0,,,2002.0,4.0,4.0,0
+X5crHxs,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2002.0,,,2002.0,6.0,6.0,0
+x7xRjrj,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2017.0,,,2017.0,218.0,218.0,0
+x7xRjrj,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],,,2017.0,,,2017.0,27.0,27.0,0
+x9MFcS6,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2018.0,,,2018.0,3.0,3.0,0
+JUk94qY,"['Lesser Antilles', 'Puerto Rico', 'Hispaniola', 'Cuba', 'Bahamas']","[[], ['PRI'], [], ['CUB'], ['BHS']]","['archipelago:archipelago', 'administrative:state', 'island:island', 'administrative:country', 'administrative:archipelago']","['lesser-antilles', 'puerto-rico', 'hispaniola', 'cuba', 'bahamas']",,,2009.0,,,2009.0,0.0,0.0,0
+JulSM7K,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],7.0,8.0,2013.0,8.0,8.0,2013.0,4.0,4.0,0
+jVCQNCz,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2018.0,,,2018.0,53.0,53.0,0
+JVTR4h8,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2018.0,,,2018.0,1.0,1.0,0
+jVWTI1E,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2007.0,,,2007.0,11.0,11.0,0
+jWzepQ6,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2007.0,,,2007.0,3.0,3.0,1
+K6UKnkF,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2018.0,,,2018.0,0.0,0.0,0
+K6UKnkF,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2018.0,,,2018.0,7.0,7.0,0
+K7eIvri,['Netherlands'],[['NLD']],['administrative:country'],['netherlands'],,,2023.0,,,2023.0,1.0,1.0,0
+K7eIvri,['Germany'],[['DEU']],['administrative:country'],['germany'],,,2023.0,,,2023.0,1.0,1.0,0
+k8WEd8O,['Bahamas'],[['BHS']],['administrative:archipelago'],['bahamas'],,,2004.0,,,2004.0,2.0,2.0,0
+k8WEd8O,['United States'],[['USA']],['administrative:country'],['united-states'],,,2004.0,,,2004.0,48.0,48.0,0
+KcmEPjR,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2022.0,,,2022.0,12.0,12.0,0
+AWm3BdZ,['Philippines'],[['PHL']],['administrative:country'],['philippines'],17.0,7.0,2013.0,17.0,7.0,2013.0,2.0,2.0,0
+BiLGdUm,['United States'],[['USA']],['administrative:country'],['united-states'],,,2000.0,,,2000.0,3.0,3.0,0
+BmBP4K5,['Samoa'],[['WSM']],['administrative:country'],['samoa'],,,2005.0,,,2005.0,2.0,2.0,1
+BnbihyF,['United States'],[['USA']],['administrative:country'],['united-states'],,,2004.0,,,2004.0,9.0,9.0,0
+BnMCHHo,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2008.0,,,2008.0,2.0,2.0,0
+BnMCHHo,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2008.0,,,2008.0,4.0,4.0,0
+BtromH6,['Federated States of Micronesia'],[[]],['administrative:country'],['federated-states-of-micronesia'],,,2001.0,,,2001.0,1.0,1.0,1
+BUs3ibJ,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2018.0,,,2018.0,1.0,1.0,0
+bUZWmtW,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2003.0,,,2003.0,12.0,12.0,1
+bw6EB0h,['United States'],[['USA']],['administrative:country'],['united-states'],,,2007.0,,,2007.0,3.0,3.0,0
+bwxrMDB,['United States'],[['USA']],['administrative:country'],['united-states'],,,2009.0,,,2009.0,7.0,7.0,0
+bwxrMDB,"['North Carolina, United States']",[['USA.34_1']],['administrative:state'],['north-carolina--united-states'],,,2009.0,,,2009.0,1.0,1.0,0
+bwxrMDB,"['New York, United States']",[['USA.33_1']],['administrative:state'],['new-york--united-states'],,,2009.0,,,2009.0,1.0,1.0,0
+bXqGa8y,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2020.0,,,2020.0,28.0,29.0,1
+bXqGa8y,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2020.0,,,2020.0,16.0,17.0,1
+bXqGa8y,['Panama'],[['PAN']],['administrative:country'],['panama'],,,2020.0,,,2020.0,1.0,1.0,0
+byTYewo,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2013.0,,,2013.0,2.0,2.0,0
+ezRcz38,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2023.0,,,2023.0,0.0,0.0,0
+ezRcz38,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2023.0,,,2023.0,0.0,0.0,0
+ezRcz38,['Hong Kong'],[['CHN.HKG']],['administrative:region'],['hong-kong'],,,2023.0,,,2023.0,0.0,0.0,0
+F071a5J,['Venezuela'],[['VEN']],['administrative:country'],['venezuela'],,,2022.0,,,2022.0,54.0,54.0,0
+F071a5J,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2022.0,,,2022.0,5.0,5.0,0
+F071a5J,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2022.0,,,2022.0,4.0,4.0,0
+F071a5J,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2022.0,,,2022.0,15.0,15.0,1
+F071a5J,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2022.0,,,2022.0,14.0,14.0,0
+F071a5J,['Panama'],[['PAN']],['administrative:country'],['panama'],,,2022.0,,,2022.0,2.0,2.0,0
+f0TZUkM,['United States'],[['USA']],['administrative:country'],['united-states'],,,2018.0,,,2018.0,1.0,1.0,0
+fgQwWOd,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2017.0,,,2018.0,4.0,4.0,0
+fh8WGfX,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2004.0,,,2004.0,1.0,1.0,0
+fh8WGfX,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2004.0,,,2004.0,4.0,4.0,0
+fh8WGfX,['United States'],[['USA']],['administrative:country'],['united-states'],,,2004.0,,,2004.0,11.0,11.0,1
+FhUTSBv,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2011.0,,,2011.0,244.0,244.0,1
+FHXTIXz,['West Africa'],[[]],['fast_food:amenity'],['west-africa'],,,2015.0,,,2015.0,9.0,9.0,0
+FHXTIXz,['Cape Verde'],[['CPV']],['administrative:country'],['cape-verde'],,,2015.0,,,2015.0,2.0,2.0,1
+FIBCHE5,['United States'],[['USA']],['administrative:country'],['united-states'],,,2015.0,,,2015.0,19.0,19.0,0
+FIBCHE5,['Bahamas'],[['BHS']],['administrative:archipelago'],['bahamas'],,,2015.0,,,2015.0,1.0,1.0,1
+FIBCHE5,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2015.0,,,2015.0,1.0,1.0,0
+O9cQOxH,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2006.0,,,2006.0,0.0,0.0,1
+OA1BDV7,['Solomon Islands'],[['SLB']],['administrative:country'],['solomon-islands'],,,2020.0,,,2020.0,27.0,27.0,0
+OA1BDV7,['Vanuatu'],[['VUT']],['administrative:country'],['vanuatu'],,,2020.0,,,2020.0,2.0,2.0,0
+OA1BDV7,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2020.0,,,2020.0,1.0,1.0,0
+Oa3Ekk9,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2002.0,,,2002.0,35.0,35.0,0
+Oa3Ekk9,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2002.0,,,2002.0,12.0,12.0,0
+oDh4NPA,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2011.0,,,2011.0,1.0,1.0,0
+oEoYWSx,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2008.0,,,2008.0,0.0,0.0,0
+oF02i7f,['United States'],[['USA']],['administrative:country'],['united-states'],,,2012.0,,,2012.0,12.0,12.0,1
+Oom9sMR,['United States'],[['USA']],['administrative:country'],['united-states'],5.0,9.0,2011.0,11.0,9.0,2011.0,2.0,2.0,0
+Oom9sMR,['United Kingdom'],[['GBR']],['administrative:country'],['united-kingdom'],,,2011.0,,,2011.0,2.0,2.0,0
+oPdw5Iq,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2016.0,,,2016.0,525.0,526.0,1
+oPrLNSq,['Myanmar'],[['MMR']],['administrative:country'],['myanmar'],,,2010.0,,,2010.0,157.0,157.0,0
+oRm5cU7,['United States'],[['USA']],['administrative:country'],['united-states'],,,2020.0,,,2020.0,2.0,2.0,1
+OSvYFNq,['United States'],[['USA']],['administrative:country'],['united-states'],,,2016.0,,,2016.0,1.0,1.0,0
+OTDwhor,"['Papua New Guinea', 'Australia']","[['PNG'], ['AUS']]","['administrative:country', 'administrative:country']","['papua-new-guinea', 'australia']",,,2019.0,,,2019.0,0.0,0.0,0
+OTKF3bO,['United States'],[['USA']],['administrative:country'],['united-states'],,,2011.0,,,2011.0,12.0,12.0,1
+6twJqSm,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2008.0,,,2008.0,16.0,16.0,0
+6yxss38,['Samoa'],[['WSM']],['administrative:country'],['samoa'],,,2012.0,,,2012.0,14.0,14.0,0
+73OhCpW,['United States'],[['USA']],['administrative:country'],['united-states'],,,2018.0,,,2018.0,4.0,4.0,0
+zvT0EJw,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2019.0,,,2019.0,2.0,2.0,0
+zWQvlRJ,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2005.0,,,2005.0,34.0,34.0,0
+zWQvlRJ,['Belize'],[['BLZ']],['administrative:country'],['belize'],,,2005.0,,,2005.0,3.0,3.0,0
+ZXXSF9B,['Haiti'],[['HTI']],['administrative:country'],['haiti'],6.0,7.0,2005.0,,,,56.0,56.0,0
+ZXXSF9B,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2005.0,,,2005.0,1.0,1.0,0
+ZXXSF9B,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2005.0,,,2005.0,16.0,16.0,0
+ZXXSF9B,['United States'],[['USA']],['administrative:country'],['united-states'],,,2005.0,,,2005.0,32.0,32.0,1
+HEZgxaz,['Cook Islands'],[['COK']],['administrative:country'],['cook-islands'],,,2005.0,,,2005.0,0.0,0.0,0
+hfGmiVe,"['American Samoa, United States']",[[]],['administrative:state'],['american-samoa--united-states'],23.0,1.0,2011.0,23.0,1.0,2011.0,3.0,3.0,0
+iPRIfoA,['Philippines'],[['PHL']],['administrative:country'],['philippines'],31.0,10.0,2017.0,4.0,11.0,2017.0,8.0,8.0,0
+iPRIfoA,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],4.0,11.0,2017.0,8.0,11.0,2017.0,106.0,107.0,1
+IQUr5Jo,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2007.0,,,2007.0,11.0,11.0,0
+IQVT3mh,['Papua New Guinea'],[['PNG']],['administrative:country'],['papua-new-guinea'],,,2005.0,,,2005.0,5.0,5.0,0
+iSi6z5p,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2004.0,,,2004.0,38.0,38.0,0
+iSi6z5p,['Thailand'],[['THA']],['administrative:country'],['thailand'],,,2004.0,,,2004.0,1.0,1.0,0
+IsIbS5n,['Mariana Islands'],[[]],['archipelago:archipelago'],['mariana-islands'],,,2004.0,,,2004.0,10.0,10.0,0
+IsIbS5n,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2004.0,,,2004.0,2.0,2.0,0
+ItF9l10,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2008.0,,,2008.0,12.0,12.0,0
+ItF9l10,['Hong Kong'],[['CHN.HKG']],['administrative:region'],['hong-kong'],,,2008.0,,,2008.0,2.0,2.0,0
+cK9Xvr6,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2021.0,,,2021.0,2.0,2.0,0
+ckgFj3t,['Philippines'],[['PHL']],['administrative:country'],['philippines'],25.0,10.0,2020.0,9.0,11.0,2020.0,27.0,27.0,0
+ckgFj3t,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],27.0,10.0,2020.0,28.0,10.0,2020.0,41.0,41.0,0
+ckgFj3t,['Malaysia'],[['MYS']],['administrative:country'],['malaysia'],27.0,10.0,2020.0,27.0,10.0,2020.0,2.0,2.0,0
+ckgFj3t,['Thailand'],[['THA']],['administrative:country'],['thailand'],1.0,11.0,2020.0,1.0,11.0,2020.0,1.0,1.0,0
+CMtLrgW,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2007.0,,,2007.0,2.0,2.0,0
+CMtLrgW,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2007.0,,,2007.0,12.0,12.0,0
+DGdmSED,['Italy'],[['ITA']],['administrative:country'],['italy'],4.0,11.0,2011.0,,,,7.0,7.0,0
+DGdmSED,['France'],[['FRA']],['administrative:country'],['france'],,,2011.0,,,2011.0,5.0,5.0,0
+DGX7cVU,['Vanuatu'],[['VUT']],['administrative:country'],['vanuatu'],,,2018.0,,,2018.0,3.0,3.0,0
+DiOs4kQ,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2017.0,,,2017.0,0.0,0.0,0
+DpnpAnT,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2004.0,,,2004.0,95.0,95.0,0
+dPrUcyH,['Oman'],[['OMN']],['administrative:country'],['oman'],,,2007.0,,,2007.0,50.0,50.0,0
+dPrUcyH,['Iran'],[['IRN']],['administrative:country'],['iran'],,,2007.0,,,2007.0,28.0,28.0,0
+dtQVqUp,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2006.0,,,2006.0,34.0,34.0,0
+dv2GcoY,['United States'],[['USA']],['administrative:country'],['united-states'],,,2002.0,,,2002.0,3.0,3.0,0
+NfCCG1i,['Azores'],[['PRT.2_1']],['administrative:archipelago'],['azores'],,,2016.0,,,2016.0,1.0,1.0,0
+NfUMHPo,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2020.0,,,2020.0,6.0,6.0,0
+NJoNYTO,"['Solomon Islands', 'Vanuatu', 'Fiji']","[['SLB'], ['VUT'], ['FJI']]","['administrative:country', 'administrative:country', 'administrative:country']","['solomon-islands', 'vanuatu', 'fiji']",,,2002.0,,,2003.0,0.0,0.0,0
+tnozygf,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2013.0,,,2013.0,26.0,26.0,0
+ToLBbyK,"['Bermuda', 'Canada']","[['BMU'], ['CAN']]","['administrative:country', 'administrative:country']","['bermuda', 'canada']",,,2012.0,,,2012.0,0.0,0.0,0
+tS69PiM,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2018.0,,,2018.0,1.0,1.0,0
+tS69PiM,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2018.0,,,2018.0,1.0,1.0,0
+TSGpkMh,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2013.0,,,2013.0,11.0,11.0,0
+TSGpkMh,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2013.0,,,2013.0,86.0,86.0,0
+WavaC5d,['Indonesia'],[['IDN']],['administrative:country'],['indonesia'],,,2021.0,,,2021.0,183.0,183.0,0
+WavaC5d,['East Timor'],[[]],['administrative:country'],['east-timor'],,,2021.0,,,2021.0,42.0,42.0,0
+WavaC5d,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2021.0,,,2021.0,1.0,1.0,0
+Wb8nxFg,['Guadeloupe'],[['GLP']],['administrative:state'],['guadeloupe'],,,2022.0,,,2022.0,1.0,1.0,0
+Wb8nxFg,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2022.0,,,2022.0,21.0,21.0,0
+Wb8nxFg,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2022.0,,,2022.0,2.0,2.0,0
+Wb8nxFg,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2022.0,,,2022.0,3.0,3.0,0
+wJMOqQ3,['Greece'],[['GRC']],['administrative:country'],['greece'],,,2017.0,,,2017.0,21.0,21.0,0
+wMz2HIN,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2013.0,,,2013.0,0.0,0.0,0
+Wn8oG6U,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2000.0,,,2000.0,0.0,0.0,0
+x9W0Cwt,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2022.0,,,2022.0,5.0,5.0,0
+X9ygVol,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2013.0,,,2013.0,0.0,0.0,0
+xABVPrx,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2020.0,,,2020.0,0.0,0.0,0
+xfh9qZg,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2022.0,,,2022.0,63.0,63.0,0
+xfh9qZg,['Malawi'],[['MWI']],['administrative:country'],['malawi'],,,2022.0,,,2022.0,7.0,7.0,0
+xfh9qZg,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2022.0,,,2022.0,2.0,2.0,0
+xLfwJo6,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],,,2000.0,,,2000.0,1.0,1.0,1
+XLwy8Od,['Caribbean'],"[['AIA', 'ATG', 'ABW', 'BHS', 'BRB', 'BES', 'VGB', 'CYM', 'CUB', 'CUW', 'DMA', 'DOM', 'GRD', 'GLP', 'HTI', 'JAM', 'MTQ', 'MSR', 'PRI', 'BLM', 'KNA', 'LCA', 'MAF', 'VCT', 'SXM', 'TTO', 'TCA', 'VIR']]",['UNSD region'],[None],,,2010.0,,,2010.0,2.0,2.0,0
+XLwy8Od,['United States'],[['USA']],['administrative:country'],['united-states'],,,2010.0,,,2010.0,1.0,1.0,0
+XLwy8Od,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2010.0,,,2010.0,1.0,1.0,0
+XMp2v4X,['Vanuatu'],[['VUT']],['administrative:country'],['vanuatu'],,,2001.0,,,2001.0,2.0,2.0,0
+XMp2v4X,['New Caledonia'],[['NCL']],['administrative:archipelago'],['new-caledonia'],,,2001.0,,,2001.0,1.0,1.0,0
+XMp2v4X,['New Zealand'],[['NZL']],['administrative:country'],['new-zealand'],,,2001.0,,,2001.0,4.0,4.0,0
+XMp2v4X,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2001.0,,,2001.0,2.0,2.0,0
+xNdRXV2,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2006.0,,,2006.0,0.0,0.0,0
+yOoFPY1,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2001.0,,,2001.0,3.0,3.0,0
+z5loLrV,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2020.0,,,2020.0,1.0,1.0,0
+zWQvlRJ,['Saint Vincent and the Grenadines'],[['VCT']],['administrative:country'],['saint-vincent-and-the-grenadines'],,,2005.0,,,2005.0,2.0,2.0,0
+j7jvyON,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2002.0,,,2002.0,124.0,124.0,0
+j7jvyON,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2002.0,,,2002.0,200.0,200.0,1
+j7p32UY,['Solomon Islands'],[['SLB']],['administrative:country'],['solomon-islands'],,,2014.0,,,2014.0,22.0,22.0,0
+j7XOfYA,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2010.0,,,2010.0,0.0,0.0,0
+j7XOfYA,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2010.0,,,2010.0,100.0,100.0,0
+JaaiX7G,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2021.0,,,2021.0,1.0,1.0,0
+jAJSwmX,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2013.0,,,2013.0,4.0,4.0,0
+jAJSwmX,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2013.0,,,2013.0,11.0,11.0,0
+JBk4uZs,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],25.0,7.0,2017.0,,,,6.0,6.0,0
+JBk4uZs,['Cambodia'],[['KHM']],['administrative:country'],['cambodia'],,,2017.0,,,2017.0,3.0,3.0,0
+JBk4uZs,['Thailand'],[['THA']],['administrative:country'],['thailand'],,,2017.0,,,2017.0,23.0,23.0,0
+jJAAQbT,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2016.0,,,2016.0,1.0,1.0,0
+jjPP69Y,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2008.0,,,2008.0,16.0,16.0,0
+jjPP69Y,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2008.0,,,2008.0,1.0,1.0,0
+jjPP69Y,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2008.0,,,2008.0,27.0,27.0,1
+jjPP69Y,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2008.0,,,2008.0,41.0,41.0,0
+JM6LppB,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2009.0,,,2009.0,39.0,39.0,0
+JM6LppB,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2009.0,,,2009.0,124.0,124.0,0
+jMhN3cT,"['Guam, United States']",[[]],['administrative:state'],['guam--united-states'],,,2023.0,,,2023.0,0.0,0.0,0
+jMhN3cT,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2023.0,,,2023.0,0.0,0.0,0
+jMhN3cT,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2023.0,,,2023.0,0.0,0.0,0
+jMhN3cT,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2023.0,,,2023.0,0.0,0.0,0
+ce6uzAB,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2000.0,,,2000.0,9.0,9.0,0
+cENbedh,['United States'],[['USA']],['administrative:country'],['united-states'],,,2008.0,,,2008.0,56.0,56.0,1
+cENbedh,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2008.0,,,2008.0,77.0,77.0,0
+cENbedh,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2008.0,,,2008.0,15.0,15.0,0
+cENbedh,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2008.0,,,2008.0,8.0,8.0,0
+cFChaKd,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2004.0,,,2004.0,70.0,70.0,0
+cFChaKd,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2004.0,,,2004.0,2.0,2.0,0
+cFChaKd,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2004.0,,,2004.0,5.0,5.0,0
+cfDeOgD,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2022.0,,,2022.0,7.0,7.0,1
+CgjugeL,['Cambodia'],[['KHM']],['administrative:country'],['cambodia'],,,2013.0,,,2013.0,104.0,104.0,0
+CgjugeL,['Thailand'],[['THA']],['administrative:country'],['thailand'],,,2013.0,,,2013.0,51.0,51.0,0
+CgjugeL,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2013.0,,,2013.0,40.0,40.0,0
+dyZ0MFj,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2018.0,,,2018.0,15.0,15.0,0
+eAskgmm,['United States'],[['USA']],['administrative:country'],['united-states'],12.0,9.0,2000.0,12.0,9.0,2000.0,3.0,3.0,0
+eBSB0fZ,['United States'],[['USA']],['administrative:country'],['united-states'],,,2007.0,,,2007.0,1.0,1.0,1
+ECDSOVA,['Indonesia'],[['IDN']],['administrative:country'],['indonesia'],,,2003.0,,,2003.0,58.0,58.0,0
+EfoU7sY,['United States'],[['USA']],['administrative:country'],['united-states'],,,2007.0,,,2007.0,1.0,1.0,0
+kehCqiI,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2011.0,,,2011.0,5.0,5.0,0
+kf1Ws6T,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2020.0,,,2020.0,1.0,1.0,0
+KGpi86Y,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2009.0,,,2009.0,3.0,3.0,0
+KGpi86Y,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2009.0,,,2009.0,2.0,2.0,0
+khNTE1b,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2004.0,,,2004.0,33.0,33.0,0
+khNTE1b,['Mayotte'],[['MYT']],['administrative:state'],['mayotte'],,,2004.0,,,2004.0,3.0,3.0,0
+KiYe3Zh,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2020.0,,,2020.0,393.0,393.0,1
+KiYe3Zh,['Cambodia'],[['KHM']],['administrative:country'],['cambodia'],,,2020.0,,,2020.0,44.0,44.0,0
+kKEHgsL,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2022.0,,,2022.0,4.0,4.0,0
+KYbmoc6,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2012.0,,,2012.0,27.0,27.0,0
+KYbmoc6,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2012.0,,,2012.0,7.0,7.0,0
+KYbmoc6,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2012.0,,,2012.0,8.0,8.0,0
+kzs1QeW,['Myanmar'],[['MMR']],['administrative:country'],['myanmar'],16.0,7.0,2015.0,,,,103.0,103.0,0
+l2i6Img,['British Isles'],[[]],['archipelago:archipelago'],['british-isles'],,,2002.0,,,2002.0,1.0,1.0,0
+L3FyBYR,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2000.0,,,2000.0,48.0,48.0,0
+l4VjmOv,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2018.0,,,2018.0,2.0,2.0,0
+L6nU5sX,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2015.0,,,2015.0,33.0,33.0,0
+L6nU5sX,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2015.0,,,2015.0,40.0,40.0,0
+L6nU5sX,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2015.0,,,2015.0,1.0,1.0,0
+lTBlF8D,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2017.0,,,2017.0,6.0,6.0,0
+lTnU7Hy,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2005.0,,,2005.0,1.0,1.0,0
+lTnU7Hy,['United States'],[['USA']],['administrative:country'],['united-states'],,,2005.0,,,2005.0,1.0,1.0,0
+LudUVQ9,['United States'],[['USA']],['administrative:country'],['united-states'],,,2002.0,,,2002.0,1.0,1.0,0
+lUuROcE,['Rwanda'],[['RWA']],['administrative:country'],['rwanda'],,,2018.0,,,2018.0,200.0,300.0,1
+lUuROcE,['Kenya'],[['KEN']],['administrative:country'],['kenya'],,,2018.0,,,2018.0,186.0,187.0,1
+lUuROcE,['Somalia'],[['SOM']],['administrative:country'],['somalia'],,,2018.0,,,2018.0,36.0,36.0,0
+lUuROcE,['Burundi'],[['BDI']],['administrative:country'],['burundi'],,,2018.0,,,2018.0,7.0,7.0,0
+lUuROcE,['Djibouti'],[['DJI']],['administrative:country'],['djibouti'],,,2018.0,,,2018.0,2.0,2.0,0
+lUuROcE,['Uganda'],[['UGA']],['administrative:country'],['uganda'],,,2018.0,,,2018.0,45.0,45.0,0
+lUwwjfR,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2011.0,,,2011.0,35.0,35.0,0
+lUwwjfR,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2011.0,,,2011.0,2.0,2.0,0
+lUwwjfR,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2011.0,,,2011.0,1.0,1.0,0
+LW2ZLAV,['Antigua and Barbuda'],[['ATG']],['administrative:country'],['antigua-and-barbuda'],,,2010.0,,,2010.0,1.0,1.0,0
+LW2ZLAV,['United States'],[['USA']],['administrative:country'],['united-states'],,,2010.0,,,2010.0,6.0,6.0,0
+LW2ZLAV,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2010.0,,,2010.0,1.0,1.0,0
+LwlN77K,['United States'],[['USA']],['administrative:country'],['united-states'],,,2020.0,,,2020.0,0.0,0.0,0
+nTVaTQN,['United States'],[['USA']],['administrative:country'],['united-states'],,,2005.0,,,2005.0,2836.0,2936.0,1
+rMuB5ox,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2002.0,,,2002.0,33.0,33.0,0
+RN49LUO,['United States'],[['USA']],['administrative:country'],['united-states'],,,2007.0,,,2007.0,7.0,7.0,1
+rpoiW7j,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2018.0,,,2018.0,1.0,1.0,1
+rqO6fqH,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2023.0,,,2023.0,2.0,2.0,0
+rRB9vKm,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2007.0,,,2007.0,0.0,0.0,1
+RsD0ju7,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2008.0,,,2008.0,16.0,16.0,0
+uRVBn6c,"['Florida, United States']",[['USA.10_1']],['administrative:state'],['florida--united-states'],,,2020.0,,,2020.0,3.0,3.0,0
+uRVBn6c,"['Alabama, United States']",[['USA.1_1']],['administrative:state'],['alabama--united-states'],,,2020.0,,,2020.0,2.0,2.0,0
+uRVBn6c,['Georgia'],[['USA.11_1']],['administrative:country'],['georgia'],,,2020.0,,,2020.0,3.0,3.0,0
+uRVBn6c,"['South Carolina, United States']",[['USA.41_1']],['administrative:state'],['south-carolina--united-states'],,,2020.0,,,2020.0,1.0,1.0,0
+us9wJni,['Malawi'],[['MWI']],['administrative:country'],['malawi'],,,2015.0,,,2015.0,176.0,176.0,0
+us9wJni,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2015.0,,,2015.0,86.0,86.0,0
+us9wJni,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2015.0,,,2015.0,46.0,46.0,0
+USjtg6c,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2015.0,,,2015.0,2.0,2.0,0
+uuWSSap,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2017.0,,,2017.0,4.0,4.0,0
+uW8fbzo,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2007.0,,,2007.0,0.0,0.0,0
+hW1Nbnm,['Solomon Islands'],[['SLB']],['administrative:country'],['solomon-islands'],,,2017.0,,,2017.0,2.0,2.0,0
+hw7PDim,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2008.0,,,2008.0,8.0,8.0,0
+HxAiN2z,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2006.0,,,2006.0,0.0,0.0,0
+hxqgdSC,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2005.0,,,2005.0,6.0,6.0,0
+hxqgdSC,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2005.0,,,2005.0,29.0,29.0,0
+ICvMEa2,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2002.0,,,2002.0,2.0,2.0,0
+IdMn48p,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2007.0,,,2007.0,3447.0,3447.0,0
+IEQw7gQ,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2014.0,,,2014.0,6.0,6.0,0
+IEQw7gQ,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2014.0,,,2014.0,10.0,10.0,0
+if2HViU,['Indonesia'],[['IDN']],['administrative:country'],['indonesia'],9.0,1.0,2013.0,10.0,1.0,2013.0,14.0,14.0,0
+IfizxrE,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2007.0,,,2007.0,3.0,3.0,1
+IfizxrE,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2007.0,,,2007.0,20.0,20.0,0
+ifNtSTF,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2011.0,,,2011.0,48.0,48.0,0
+iGmdZng,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2001.0,,,2001.0,13.0,14.0,1
+igXObdH,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],,,2012.0,,,2012.0,10.0,10.0,0
+igXObdH,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2012.0,,,2012.0,122.0,122.0,1
+iInqihv,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2005.0,,,2005.0,5.0,5.0,0
+iInqihv,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2005.0,,,2005.0,167.0,167.0,0
+FSqHA3i,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2013.0,,,2013.0,12.0,12.0,0
+Fu4omy2,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2018.0,,,2018.0,8.0,8.0,0
+FUdnjuD,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],,,2016.0,,,2016.0,105.0,105.0,0
+FUdnjuD,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2016.0,,,2016.0,56.0,56.0,1
+Fvd984t,['Oman'],[['OMN']],['administrative:country'],['oman'],,,2002.0,,,2002.0,9.0,9.0,1
+fvDqhIO,['Indonesia'],[['IDN']],['administrative:country'],['indonesia'],3.0,12.0,2020.0,8.0,12.0,2020.0,8.0,8.0,0
+fvlceiw,['Spain'],[['ESP']],['administrative:country'],['spain'],,,2020.0,,,2020.0,1.0,1.0,0
+fxB7xh5,"['Mexico', 'United States']","[['MEX'], ['USA']]","['administrative:country', 'administrative:country']","['mexico', 'united-states']",,,2004.0,,,2004.0,0.0,0.0,0
+fZciWWk,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2009.0,,,2009.0,863.0,863.0,1
+fZciWWk,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2009.0,,,2009.0,8.0,8.0,0
+fZciWWk,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2009.0,,,2009.0,28.0,28.0,1
+GaaJ5N4,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2016.0,,,2016.0,0.0,0.0,0
+GaRk62U,"['Mexico', 'United States']","[['MEX'], ['USA']]","['administrative:country', 'administrative:country']","['mexico', 'united-states']",,,2018.0,,,2018.0,0.0,0.0,0
+GEy9Oqz,['United States'],[['USA']],['administrative:country'],['united-states'],,,2019.0,,,2019.0,2.0,2.0,0
+gFk0l6i,['United States'],[['USA']],['administrative:country'],['united-states'],,,2001.0,,,2001.0,41.0,41.0,0
+gFk0l6i,['United States'],[['USA']],['administrative:country'],['united-states'],,,2001.0,,,2001.0,40.0,40.0,1
+gFrr4Qf,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],,,2020.0,,,2020.0,2.0,2.0,0
+gFrr4Qf,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2020.0,,,2020.0,9.0,9.0,0
+gGVWx7x,['United States'],[['USA']],['administrative:country'],['united-states'],,,2019.0,,,2019.0,3.0,3.0,0
+qxHXHKn,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2013.0,,,2013.0,14.0,14.0,1
+2pwTcpS,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2018.0,,,2018.0,6.0,6.0,0
+2pwTcpS,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2018.0,,,2018.0,13.0,13.0,0
+2rnp1WE,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],21.0,9.0,2008.0,23.0,9.0,2008.0,6.0,6.0,0
+2rnp1WE,['United States'],[['USA']],['administrative:country'],['united-states'],,,2008.0,,,2008.0,2.0,2.0,0
+2vXO46g,['French Polynesia'],[['PYF']],['administrative:state'],['french-polynesia'],,,2010.0,,,2010.0,1.0,1.0,0
+2xRB4VQ,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2018.0,,,2018.0,52.0,52.0,0
+32QkKzJ,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2015.0,,,2015.0,16.0,16.0,0
+abICyUu,"['Bahamas', 'United States', 'Bermuda']","[['BHS'], ['USA'], ['BMU']]","['administrative:archipelago', 'administrative:country', 'administrative:country']","['bahamas', 'united-states', 'bermuda']",,,2011.0,,,2011.0,0.0,0.0,0
+Ttc19DS,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2007.0,,,2007.0,1.0,1.0,0
+TuIXcBe,['Myanmar'],[['MMR']],['administrative:country'],['myanmar'],,,2006.0,,,2006.0,37.0,37.0,0
+tux8Yno,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2020.0,,,2020.0,112.0,112.0,0
+tux8Yno,['Cambodia'],[['KHM']],['administrative:country'],['cambodia'],,,2020.0,,,2020.0,25.0,25.0,0
+tux8Yno,['Laos'],[['LAO']],['administrative:country'],['laos'],,,2020.0,,,2020.0,1.0,1.0,0
+TVSRDOG,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2021.0,,,2021.0,343.0,343.0,1
+TVSRDOG,['Pakistan'],"[['Z06', 'PAK']]",['administrative:country'],['pakistan'],,,2021.0,,,2021.0,5.0,5.0,0
+tW5CTDu,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2022.0,,,2022.0,1.0,1.0,0
+Ty4M68W,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2012.0,,,2012.0,9.0,9.0,1
+Tz2kgJI,['Vanuatu'],[['VUT']],['administrative:country'],['vanuatu'],,,2015.0,,,2015.0,11.0,11.0,0
+Tz2kgJI,['Vanuatu'],[['VUT']],['administrative:country'],['vanuatu'],,,2015.0,,,2015.0,16.0,16.0,0
+vrk3YW5,['United Kingdom'],[['GBR']],['administrative:country'],['united-kingdom'],,,2014.0,,,2014.0,3.0,3.0,0
+vSHOH87,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2014.0,,,2014.0,3.0,3.0,0
+vSHOH87,['United States'],[['USA']],['administrative:country'],['united-states'],,,2014.0,,,2014.0,2.0,2.0,0
+vxzPGuk,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],15.0,8.0,2008.0,,,,4.0,4.0,1
+vxzPGuk,['Haiti'],[['HTI']],['administrative:country'],['haiti'],15.0,8.0,2008.0,,,,10.0,10.0,0
+vxzPGuk,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],15.0,8.0,2008.0,,,,1.0,1.0,0
+XvyRkqz,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2024.0,,,2024.0,3000.0,4000.0,1
+XvyRkqz,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2024.0,,,2024.0,18.0,18.0,0
+XXIEBvY,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2014.0,,,2014.0,18.0,18.0,0
+Y1KfLgI,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2022.0,,,2022.0,4.0,5.0,1
+Y1KfLgI,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2022.0,,,2022.0,3.0,3.0,0
+y4XWojd,['United States'],[['USA']],['administrative:country'],['united-states'],,,2024.0,,,2024.0,3.0,3.0,0
+Y59EyEr,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2015.0,,,2015.0,14.0,14.0,0
+Y5l4is7,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2012.0,,,2012.0,48.0,48.0,0
+y6MpbY5,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2018.0,,,2018.0,51.0,51.0,0
+y8bhZ62,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2021.0,,,2021.0,1.0,1.0,0
+yKcO1ck,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2017.0,,,2017.0,5.0,5.0,0
+ylkH31P,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2000.0,,,2000.0,3.0,3.0,0
+Yn4Pbu5,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2008.0,,,2008.0,4.0,4.0,0
+ynKnDrM,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2018.0,,,2018.0,0.0,0.0,0
+ynKnDrM,['South China'],[[]],['neighbourhood:neighbourhood'],['south-china'],,,2018.0,,,2018.0,13.0,13.0,0
+EHMghN9,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2007.0,,,2007.0,130.0,140.0,1
+EHMghN9,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2007.0,,,2007.0,3.0,3.0,0
+eKEqVDx,['Oman'],[['OMN']],['administrative:country'],['oman'],,,2019.0,,,2019.0,5.0,5.0,0
+eLaAdM3,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2024.0,,,2024.0,26.0,27.0,1
+eLaAdM3,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2024.0,,,2024.0,3.0,3.0,0
+EnHqbjZ,['United States'],[['USA']],['administrative:country'],['united-states'],,,2023.0,,,2023.0,1.0,1.0,0
+eq5RR4V,['United States'],[['USA']],['administrative:country'],['united-states'],28.0,8.0,2009.0,28.0,8.0,2009.0,1.0,1.0,0
+eQrq2mS,['Mariana Islands'],[[]],['archipelago:archipelago'],['mariana-islands'],,,2007.0,,,2007.0,0.0,0.0,0
+eRbxNIv,['Belize'],[['BLZ']],['administrative:country'],['belize'],,,2008.0,,,2008.0,9.0,9.0,0
+LO5b9QL,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2021.0,,,2021.0,1.0,1.0,0
+lONdKGQ,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2005.0,,,2005.0,20.0,30.0,1
+lONdKGQ,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2005.0,,,2005.0,2.0,2.0,0
+LOPtYJ3,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2023.0,,,2023.0,2.0,2.0,0
+LOPtYJ3,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2023.0,,,2023.0,1.0,1.0,0
+LQyf0xZ,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2000.0,,,2000.0,1.0,1.0,0
+lRkqXGP,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2006.0,,,2006.0,6.0,6.0,0
+lRkqXGP,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2006.0,,,2006.0,88.0,88.0,0
+lRQhAqn,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2018.0,,,2018.0,16.0,16.0,0
+056e0i1,['Morocco'],[['MAR']],['administrative:country'],['morocco'],23.0,9.0,2022.0,1.0,10.0,2022.0,0.0,0.0,1
+09s5YQM,['Réunion'],[['REU']],['administrative:state'],['reunion'],,,2018.0,,,2018.0,2.0,2.0,0
+0agnxoR,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2015.0,,,2015.0,3.0,3.0,0
+0agnxoR,['Russia'],[['RUS']],['administrative:country'],['russia'],,,2015.0,,,2015.0,1.0,1.0,0
+0BCpVQQ,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2021.0,,,2021.0,16.0,16.0,0
+0BCpVQQ,['Sri Lanka'],[['LKA']],['administrative:country'],['sri-lanka'],,,2021.0,,,2021.0,25.0,25.0,0
+0CR5UST,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2019.0,,,2019.0,98.0,99.0,1
+0E6OrGE,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2002.0,,,2002.0,5.0,5.0,1
+0EmgYyq,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2005.0,,,2005.0,15.0,15.0,0
+0EmgYyq,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2005.0,,,2005.0,15.0,15.0,0
+0EWIseD,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2016.0,,,2016.0,0.0,0.0,0
+0IEVG0x,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2014.0,,,2014.0,3.0,3.0,0
+0iYowbd,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2017.0,,,2017.0,1.0,1.0,1
+0sLuPmH,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2003.0,,,2003.0,64.0,64.0,0
+0sLuPmH,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2003.0,,,2003.0,20.0,20.0,0
+0sLuPmH,['Hong Kong'],[['CHN.HKG']],['administrative:region'],['hong-kong'],,,2003.0,,,2003.0,1.0,1.0,0
+0SRPaCn,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2006.0,,,2006.0,0.0,0.0,0
+0yNk8vZ,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2015.0,,,2015.0,3.0,3.0,0
+8jzkCyT,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2023.0,,,2023.0,2.0,2.0,0
+8M0SJJE,['Thailand'],[['THA']],['administrative:country'],['thailand'],,,2018.0,,,2019.0,8.0,8.0,0
+8M0SJJE,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2018.0,,,2019.0,1.0,1.0,0
+8M0SJJE,['Malaysia'],[['MYS']],['administrative:country'],['malaysia'],,,2018.0,,,2019.0,1.0,1.0,0
+8mQ2i9t,"['Taiwan', 'China']","[['TWN'], ['Z03', 'CHN', 'Z08', 'Z02']]","['CN Province', 'administrative:country']","['taiwan', 'china']",,,2001.0,,,2001.0,201.0,301.0,1
+8OI5Um0,['United States'],[['USA']],['administrative:country'],['united-states'],,,2020.0,,,2020.0,2.0,2.0,0
+8QNtfDw,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2018.0,,,2018.0,2.0,2.0,0
+8QNtfDw,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2018.0,,,2018.0,1.0,1.0,0
+8UdOS7U,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2004.0,,,2004.0,31.0,41.0,1
+8UdOS7U,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2004.0,,,2004.0,22.0,22.0,0
+8ujB3TZ,['United States'],[['USA']],['administrative:country'],['united-states'],,9.0,1930.0,,9.0,1930.0,1.0,1.0,0
+8zmte7i,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2022.0,,,2022.0,83.0,83.0,0
+8zmte7i,['Namibia'],[['NAM']],['administrative:country'],['namibia'],,,2022.0,,,2022.0,7.0,7.0,0
+8zmte7i,['Niger'],[['NER']],['administrative:country'],['niger'],,,2022.0,,,2022.0,168.0,168.0,0
+8zmte7i,['Rwanda'],[['RWA']],['administrative:country'],['rwanda'],,,2022.0,,,2022.0,15.0,15.0,0
+8zmte7i,['Senegal'],[['SEN']],['administrative:country'],['senegal'],,,2022.0,,,2022.0,3.0,3.0,0
+8zmte7i,['Sierra Leone'],[['SLE']],['administrative:country'],['sierra-leone'],,,2022.0,,,2022.0,8.0,8.0,0
+8zmte7i,['South Africa'],[['ZAF']],['administrative:country'],['south-africa'],,,2022.0,,,2022.0,458.0,458.0,0
+8zmte7i,['Sudan'],[['SDN']],['administrative:country'],['sudan'],,,2022.0,,,2022.0,134.0,134.0,0
+8zmte7i,['Tanzania'],[['TZA']],['administrative:country'],['tanzania'],,,2022.0,,,2022.0,5.0,5.0,0
+8zmte7i,['The Gambia'],[[]],['administrative:country'],['the-gambia'],,,2022.0,,,2022.0,11.0,11.0,0
+8zmte7i,['Uganda'],[['UGA']],['administrative:country'],['uganda'],,,2022.0,,,2022.0,39.0,39.0,0
+R0MHYRH,['Federated States of Micronesia'],[[]],['administrative:country'],['federated-states-of-micronesia'],,,2002.0,,,2002.0,48.0,48.0,0
+R0MHYRH,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2002.0,,,2002.0,58.0,58.0,0
+R0MHYRH,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2002.0,,,2002.0,6.0,6.0,0
+udMQmrE,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2016.0,,,2016.0,18.0,18.0,0
+udMQmrE,['Hong Kong'],[['CHN.HKG']],['administrative:region'],['hong-kong'],,,2016.0,,,2016.0,1.0,1.0,0
+UDr1hrO,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2021.0,,,2021.0,4.0,4.0,0
+UDr1hrO,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2021.0,,,2021.0,14.0,14.0,1
+ug7KAME,['United States'],[['USA']],['administrative:country'],['united-states'],,,2009.0,,,2009.0,2.0,2.0,0
+upEJqdA,['Mozambique'],[['MOZ']],['administrative:country'],['mozambique'],,,2019.0,,,2019.0,602.0,602.0,0
+upEJqdA,['Malawi'],[['MWI']],['administrative:country'],['malawi'],,,2019.0,,,2019.0,60.0,60.0,0
+upEJqdA,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2019.0,,,2019.0,1.0,1.0,0
+upEJqdA,['Zimbabwe'],[['ZWE']],['administrative:country'],['zimbabwe'],,,2019.0,,,2019.0,634.0,634.0,0
+uQqSGgH,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2014.0,,,2014.0,12.0,12.0,0
+uQqSGgH,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2014.0,,,2014.0,11.0,11.0,0
+uQqSGgH,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2014.0,,,2014.0,13.0,13.0,0
+uQqSGgH,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2014.0,,,2014.0,12.0,12.0,0
+vipg5Ed,['Mexico'],[['MEX']],['administrative:country'],['mexico'],1.0,7.0,2023.0,1.0,7.0,2023.0,1.0,1.0,0
+VjbXcae,['Brazil'],[['BRA']],['administrative:country'],['brazil'],,,2004.0,,,2004.0,0.0,0.0,1
+vkioQ11,['Fiji'],[['FJI']],['administrative:country'],['fiji'],,,2020.0,,,2020.0,2.0,2.0,0
+vkrb1or,['Bermuda'],[['BMU']],['administrative:country'],['bermuda'],,,2014.0,,,2014.0,0.0,0.0,0
+vmsQl2X,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2008.0,,,2008.0,1.0,1.0,0
+vmsQl2X,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2008.0,,,2008.0,3.0,3.0,0
+VNbweLC,['Hong Kong'],[['CHN.HKG']],['administrative:region'],['hong-kong'],7.0,9.0,2023.0,8.0,9.0,2023.0,4.0,4.0,0
+VNbweLC,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],7.0,9.0,2023.0,8.0,9.0,2023.0,11.0,11.0,0
+yW3l1WW,"['American Samoa, United States']",[[]],['administrative:state'],['american-samoa--united-states'],,,2015.0,,,2016.0,1.0,1.0,0
+yWe0sqo,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2018.0,,,2018.0,2.0,2.0,0
+YwVBYji,['Philippines'],[['PHL']],['administrative:country'],['philippines'],22.0,8.0,2003.0,,,,1.0,1.0,0
+YwVBYji,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2003.0,,,2003.0,2.0,2.0,0
+YwVBYji,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2003.0,,,2003.0,1.0,1.0,0
+yZqLfIL,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2012.0,,,2012.0,54.0,54.0,0
+yZqLfIL,['Taiwan'],[['TWN']],['CN Province'],['taiwan'],,,2012.0,,,2012.0,6.0,7.0,1
+yZqLfIL,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2012.0,,,2012.0,25.0,25.0,0
+Yzu4sDb,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2012.0,,,2012.0,1.0,1.0,0
+Yzu4sDb,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2012.0,,,2012.0,1.0,1.0,0
+GI66IPR,['Northern Territory'],[['AUS.6_1']],['administrative:territory'],['northern-territory'],7.0,3.0,2007.0,,,,2.0,2.0,0
+GI66IPR,['Western Australia'],[['AUS.11_1']],['administrative:state'],['western-australia'],8.0,3.0,2007.0,11.0,3.0,2007.0,3.0,3.0,0
+GiUEiWe,['Nicaragua'],[['NIC']],['administrative:country'],['nicaragua'],,,2017.0,,,2017.0,16.0,16.0,0
+GiUEiWe,['Costa Rica'],[['CRI']],['administrative:country'],['costa-rica'],,,2017.0,,,2017.0,14.0,14.0,0
+GiUEiWe,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2017.0,,,2017.0,5.0,5.0,0
+GiUEiWe,['Panama'],[['PAN']],['administrative:country'],['panama'],,,2017.0,,,2017.0,7.0,7.0,0
+GiUEiWe,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2017.0,,,2017.0,3.0,3.0,0
+GiUEiWe,['El Salvador'],[['SLV']],['administrative:country'],['el-salvador'],,,2017.0,,,2017.0,1.0,1.0,0
+GiUEiWe,['United States'],[['USA']],['administrative:country'],['united-states'],,,2017.0,,,2017.0,2.0,2.0,0
+gKB4MHh,['India'],"[['Z07', 'IND', 'Z01', 'Z04', 'Z05', 'Z09']]",['administrative:country'],['india'],,,2018.0,,,2018.0,89.0,89.0,1
+gKB4MHh,['Bangladesh'],[['BGD']],['administrative:country'],['bangladesh'],,,2018.0,,,2018.0,0.0,0.0,0
+gn2VRbZ,['Yemen'],[['YEM']],['administrative:country'],['yemen'],,,2018.0,,,2018.0,24.0,24.0,0
+gn2VRbZ,['Oman'],[['OMN']],['administrative:country'],['oman'],,,2018.0,,,2018.0,7.0,7.0,0
+gneO7B8,['New Caledonia'],[['NCL']],['administrative:archipelago'],['new-caledonia'],,,2003.0,,,2003.0,2.0,2.0,0
+gnO7uAl,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2006.0,,,2006.0,0.0,0.0,0
+gO80XUH,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2013.0,,,2013.0,169.0,169.0,0
+H30PylK,"['Japan', 'China']","[['JPN'], ['Z03', 'CHN', 'Z08', 'Z02']]","['administrative:country', 'administrative:country']","['japan', 'china']",,,2018.0,,,2018.0,0.0,0.0,0
+h4sDHjI,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2019.0,,,2019.0,1.0,1.0,0
+h78uHVR,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2010.0,,,2010.0,16.0,16.0,0
+h78uHVR,['United States'],[['USA']],['administrative:country'],['united-states'],,,2010.0,,,2010.0,8.0,8.0,1
+h78uHVR,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2010.0,,,2010.0,2.0,2.0,0
+H7DVuRz,['United States'],[['USA']],['administrative:country'],['united-states'],,,2007.0,,,2007.0,1.0,1.0,0
+h9FcRkX,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2000.0,,,2000.0,18.0,18.0,1
+HBZiFzH,['United States'],[['USA']],['administrative:country'],['united-states'],,,2000.0,,,2000.0,2.0,2.0,0
+HC3o7le,['Myanmar'],[['MMR']],['administrative:country'],['myanmar'],,,2004.0,,,2004.0,236.0,236.0,0
+mCir10E,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2001.0,,,2001.0,6.0,6.0,0
+mCir10E,['United States'],[['USA']],['administrative:country'],['united-states'],,,2001.0,,,2001.0,6.0,6.0,1
+meDxUCr,"['Belize', 'Mexico', 'Guatemala', 'Honduras', 'Jamaica', 'Cayman Islands']","[['BLZ'], ['MEX'], ['GTM'], ['HND'], ['JAM'], ['CYM']]","['administrative:country', 'administrative:country', 'administrative:country', 'administrative:country', 'administrative:country', 'administrative:country']","['belize', 'mexico', 'guatemala', 'honduras', 'jamaica', 'cayman-islands']",,,2020.0,,,2020.0,0.0,0.0,0
+MeK537T,['Madagascar'],[['MDG']],['administrative:country'],['madagascar'],,,2002.0,,,2002.0,3.0,3.0,0
+MeK537T,['Réunion'],[['REU']],['administrative:state'],['reunion'],,,2002.0,,,2002.0,1.0,1.0,0
+Mg5Blrb,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2003.0,,,2003.0,10.0,10.0,1
+MgALo2f,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2016.0,,,2016.0,0.0,0.0,0
+mGuJvfU,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2013.0,,,2013.0,4.0,4.0,0
+QDMUyDG,"['Queensland', 'Solomon Islands', 'Vanuatu', 'New Caledonia', 'Tonga']","[['AUS.7_1'], ['SLB'], ['VUT'], ['NCL'], ['TON']]","['administrative:state', 'administrative:country', 'administrative:country', 'administrative:archipelago', 'administrative:country']","['queensland', 'solomon-islands', 'vanuatu', 'new-caledonia', 'tonga']",,,2012.0,,,2012.0,0.0,0.0,0
+QhVXskR,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2011.0,,,2011.0,19.0,19.0,1
+Qkgfh5g,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2011.0,,,2011.0,0.0,0.0,0
+QLa6OMG,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2018.0,,,2018.0,1.0,1.0,1
+QLa6OMG,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2018.0,,,2018.0,1.0,1.0,0
+qTeeTDS,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2013.0,,,2013.0,0.0,0.0,0
+QV2QoTm,['United States'],[['USA']],['administrative:country'],['united-states'],,,2004.0,,,2004.0,3.0,3.0,1
+QV2QoTm,['Canada'],[['CAN']],['administrative:country'],['canada'],,,2004.0,,,2004.0,1.0,1.0,1
+QVxmHST,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2004.0,,,2004.0,0.0,0.0,0
+qWZPmnV,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2023.0,,,2023.0,2.0,2.0,0
+qWZPmnV,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2023.0,,,2023.0,1.0,1.0,0
+QX5CYkT,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2012.0,,,2012.0,3.0,3.0,0
+QX5CYkT,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2012.0,,,2012.0,19.0,19.0,0
+QX5CYkT,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],,,2012.0,,,2012.0,59.0,59.0,0
+QX5CYkT,['Offshore'],[[]],['nightclub:amenity'],['offshore'],,,2012.0,,,2012.0,9.0,9.0,0
+5ckbHOR,['United States'],[['USA']],['administrative:country'],['united-states'],,,2021.0,,,2021.0,4.0,4.0,0
+5eKhtNR,['Japan'],[['JPN']],['administrative:country'],['japan'],25.0,10.0,2019.0,25.0,10.0,2019.0,13.0,13.0,0
+5GCZovn,"['Hawaii, United States']",[['USA.12_1']],['administrative:state'],['hawaii--united-states'],,,2005.0,,,2005.0,0.0,0.0,0
+5i7K0tJ,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2003.0,,,2003.0,1.0,1.0,0
+8ZweDAi,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2022.0,,,2022.0,4.0,4.0,0
+90cQRiu,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2019.0,,,2019.0,5.0,5.0,1
+94xXF1m,"['Bermuda', 'United States', 'Canada', 'Greenland']","[['BMU'], ['USA'], ['CAN'], ['GRL']]","['administrative:country', 'administrative:country', 'administrative:country', 'administrative:country']","['bermuda', 'united-states', 'canada', 'greenland']",,,2001.0,,,2001.0,0.0,0.0,0
+95q4WmA,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2017.0,,,2017.0,17.0,17.0,0
+97IW6ou,['Philippines'],[['PHL']],['administrative:country'],['philippines'],28.0,7.0,2008.0,,,,7.0,7.0,0
+97IW6ou,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],28.0,7.0,2008.0,,,,1.0,1.0,0
+9A5hijH,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2020.0,,,2020.0,7.0,7.0,0
+9a94zHd,['North Korea'],[['PRK']],['administrative:country'],['north-korea'],19.0,7.0,2012.0,17.0,9.0,2012.0,330.0,340.0,1
+9asNc1P,"['Trinidad and Tobago', 'Puerto Rico', 'United States Virgin Islands, United States', 'British Virgin Islands', 'Venezuela', 'Windward Islands']","[['TTO'], ['PRI'], [], ['VGB'], ['VEN'], ['PYF.2_1']]","['administrative:country', 'administrative:state', 'administrative:state', 'administrative:country', 'administrative:country', 'administrative:archipelago']","['trinidad-and-tobago', 'puerto-rico', 'united-states-virgin-islands--united-states', 'british-virgin-islands', 'venezuela', 'windward-islands']",,,2019.0,,,2019.0,0.0,0.0,0
+9BRfMHq,['United States'],[['USA']],['administrative:country'],['united-states'],,,2021.0,,,2021.0,14.0,14.0,0
+9BRfMHq,['Mexico'],[['MEX']],['administrative:country'],['mexico'],,,2021.0,,,2021.0,4.0,4.0,0
+9BRfMHq,['Guatemala'],[['GTM']],['administrative:country'],['guatemala'],,,2021.0,,,2021.0,1.0,1.0,0
+9EABQWW,['New Zealand'],[['NZL']],['administrative:country'],['new-zealand'],,,2023.0,,,2023.0,11.0,11.0,0
+9EABQWW,['Australia'],[['AUS']],['administrative:country'],['australia'],,,2023.0,,,2023.0,1.0,1.0,0
+9ePAyYE,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2012.0,,,2012.0,2.0,2.0,0
+AedVfVI,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2010.0,,,2010.0,102.0,102.0,0
+AedVfVI,['China'],"[['Z03', 'CHN', 'Z08', 'Z02']]",['administrative:country'],['china'],,,2010.0,,,2010.0,2.0,2.0,0
+AedVfVI,['Vietnam'],[['VNM']],['administrative:country'],['vietnam'],,,2010.0,,,2010.0,2.0,2.0,0
+afLtgcx,['Philippines'],[['PHL']],['administrative:country'],['philippines'],,,2019.0,,,2019.0,4.0,4.0,0
+afLtgcx,['South Korea'],[['KOR']],['administrative:country'],['south-korea'],,,2019.0,,,2019.0,1.0,1.0,0
+afLtgcx,['Japan'],[['JPN']],['administrative:country'],['japan'],,,2019.0,,,2019.0,1.0,1.0,0
+aGpyNtF,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2008.0,,,2008.0,74.0,74.0,0
+aGpyNtF,['Cuba'],[['CUB']],['administrative:country'],['cuba'],,,2008.0,,,2008.0,7.0,7.0,0
+aGpyNtF,['United States'],[['USA']],['administrative:country'],['united-states'],,,2008.0,,,2008.0,137.0,137.0,1
+aGpyNtF,['Dominican Republic'],[['DOM']],['administrative:country'],['dominican-republic'],,,2008.0,,,2008.0,2.0,2.0,0
+AhhLrWJ,['Grenada'],[['GRD']],['administrative:country'],['grenada'],,,2005.0,,,2005.0,1.0,1.0,0
+AhhLrWJ,['Jamaica'],[['JAM']],['administrative:country'],['jamaica'],,,2005.0,,,2005.0,5.0,5.0,0
+AhhLrWJ,['Haiti'],[['HTI']],['administrative:country'],['haiti'],,,2005.0,,,2005.0,10.0,10.0,0
+AhhLrWJ,['Honduras'],[['HND']],['administrative:country'],['honduras'],,,2005.0,,,2005.0,1.0,1.0,0
+fcVypQ8,['Puerto Rico'],[['PRI']],['administrative:state'],['puerto-rico'],,,2019.0,,,2019.0,1.0,1.0,0
+G4ldNRH,['British Columbia'],[['CAN.2_1']],['administrative:state'],['british-columbia'],,,2023.0,,,2023.0,0.0,0.0,0
