@@ -1,0 +1,2 @@
+# Ignore large database file
+data/impactdb.v1.1.1.dg_filled.db
