@@ -28,6 +28,10 @@ def find_table(names, wanted):
     key = wanted.replace("_", "").lower()
     return next(n for n in names if n.replace("_", "").lower() == key)
 
+def gid_to_iso_set(gid_text):
+    """Original notebook helper: 'USA, MEX.1_1' -> {'USA', 'MEX'}. Only valid for TEXT input."""
+    return {g.strip()[:3] for g in str(gid_text).split(",") if g.strip() and g.strip().lower() != "nan"}
+
 def extract_country_codes(gid_value):
     if pd.isna(gid_value):
         return set()
@@ -63,7 +67,7 @@ def make_plot(table, category):
     return fig
 
 
-def run_pipeline(db_path, emdat_path, out_dir, log=print):
+def run_pipeline(db_path, emdat_path, out_dir, log=print, legacy_distance=False):
     """Run Steps 1-12. Saves CSVs and PNGs in out_dir.
     Returns (EM_DAT_Wikimpacts_comparison, [(category, Figure), ...])."""
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
@@ -136,9 +140,16 @@ def run_pipeline(db_path, emdat_path, out_dir, log=print):
     df_pairs = pd.merge(df_Wikimpacts, df_EM_DAT_flood, on="Start Year", how="inner",
                         suffixes=("_Wiki", "_EMDAT"))
     log(f"  candidate pairs: {len(df_pairs)}")
-    # both columns already hold sets of country codes
-    df_pairs["Location_Distance"] = df_pairs.apply(
-        lambda row: jaccard_distance(row["Administrative_Areas_GID"], row["ISO"]), axis=1)
+    if legacy_distance:
+        # exactly what the notebook did: gid_to_iso_set applied to columns that are already sets
+        log("  (legacy distance: same as the notebook's original lambda)")
+        df_pairs["Location_Distance"] = df_pairs.apply(
+            lambda row: jaccard_distance(gid_to_iso_set(row["Administrative_Areas_GID"]),
+                                         gid_to_iso_set(row["ISO"])), axis=1)
+    else:
+        # both columns already hold sets of country codes
+        df_pairs["Location_Distance"] = df_pairs.apply(
+            lambda row: jaccard_distance(row["Administrative_Areas_GID"], row["ISO"]), axis=1)
     df_pairs["Start_Year_Score"] = compute_date_score(df_pairs["Start Year"], df_pairs["Start Year"], max_diff=1)
     df_pairs["Start_Month_Score"] = compute_date_score(df_pairs["Start Month_Wiki"], df_pairs["Start Month_EMDAT"], max_diff=6)
     df_pairs["Start_Day_Score"] = compute_date_score(df_pairs["Start Day_Wiki"], df_pairs["Start Day_EMDAT"], max_diff=15)
